@@ -1,1 +1,0 @@
-A Python library for hardware IO support on the TI Beaglebone.
