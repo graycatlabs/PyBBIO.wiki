@@ -1,4 +1,5 @@
-PyBBIO is a Python library for hardware IO support on the TI Beaglebone. <br>
+PyBBIO is a Python library for hardware IO support on the TI Beaglebone. 
+
 It is designed to mimic the Arduino API to create a friendly and familiar development environment.
 
 ##Installation
@@ -66,15 +67,15 @@ There's only a few lines of code we need to add to the above template to get the
 ```python
 LED = GPIO1_16
 ```
-Then we'll want to set the LED pin as an output in our setup routine. This is done with the pinMode() function:
+Then we'll want to set the LED pin as an output in our setup routine. This is done with the `pinMode()` function:
 ```python
 pinMode(LED, OUTPUT)
 ```
-To set the state of the LED we could use the digitalWrite() function, but since all we're doing is toggling the state of the pin, we can just use the toggle() function:
+To set the state of the LED we could use the `digitalWrite()` function, but since all we're doing is toggling the state of the pin, we can just use the `toggle()` function:
 ```python
 toggle(LED)
 ```
-And we'll also want to add a bit of a time delay into the loop using the delay() function so we can actually see the LED blinking; it takes a delay in milliseconds as an argument. 
+And we'll also want to add a bit of a time delay into the loop using the `delay()` function so we can actually see the LED blinking; it takes a delay in milliseconds as an argument. 
 
 When we put it all together:
 ```python
@@ -93,14 +94,14 @@ run(setup, loop)
 ```
 Then save and run it; you should see your LED blinking.
 
-Be sure to look through the examples in PyBBIO/examples/.
+Be sure to look through the examples in `PyBBIO/examples/`.
 
 In order for PyBBIO to allow access to certain features, there are some initialization and clean-up requirements. This is easily handled by the run() function when executing a PyBBIO program, but it makes it more tricky to use the library interactively. I'm working on a solution, but for the time being interactive mode is not supported.
 
-For full API documentation see: <a href='http://www.alexanderhiam.com/code/pybbio/'>API documentation</a>
+For full API documentation see: [API documentation](http://www.alexanderhiam.com/code/pybbio/)
 
 ##Troubleshooting
-Something not working? Chances are I don't know about it yet, so <a href='https://github.com/alexanderhiam/PyBBIO/issues'>open an issue</a> or send me an email at ahiam@marlboro.edu with all the details and I'll do my best to fix it.
+Something not working? Chances are I don't know about it yet, so [open an issue](https://github.com/alexanderhiam/PyBBIO/issues) or send me an email at ahiam@marlboro.edu with all the details and I'll do my best to fix it.
 
 
 
