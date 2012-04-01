@@ -34,6 +34,12 @@ I am working as fast as I can to add support for many of the features that the B
     # git pull
     # sh install -i
 
+##Uninstalling
+If you need to uninstall PyBBIO you can use the install.sh script:
+
+    # cd ~/PyBBIO
+    # sh install.sh -u
+
 ##Usage
 If you've worked with the Arduino and know some Python, you should hopefully have no trouble getting used to PyBBIO. Here's the basic structure of a PyBBIO program:
 ```python
