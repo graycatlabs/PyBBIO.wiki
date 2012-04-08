@@ -65,6 +65,7 @@ Let's walk through a simple example of blinking a single led:
 First, refer to the schematic to find a digital pin. we'll use GPIO1_16, which is pin 15 on the header labelled P9. We'll then connect the anode of an LED to this pin, the cathode to one end of a 330 ohm resistor, and the other end of the resistor to ground, which is pin 1 on the P9 header. 
 
 There's only a few lines of code we need to add to the above template to get the LED blinking. First, to keep things straightforward, it's nice to set a variable for the LED instead of passing around GPIO1_16, e.g.:
+
 ```python
 LED = GPIO1_16
 ```
@@ -73,12 +74,14 @@ Then we'll want to set the LED pin as an output in our setup routine. This is do
 pinMode(LED, OUTPUT)
 ```
 To set the state of the LED we could use the `digitalWrite()` function, but since all we're doing is toggling the state of the pin, we can just use the `toggle()` function:
+
 ```python
 toggle(LED)
 ```
 And we'll also want to add a bit of a time delay into the loop using the `delay()` function so we can actually see the LED blinking; it takes a delay in milliseconds as an argument. 
 
 When we put it all together:
+
 ```python
 from bbio import *
 
