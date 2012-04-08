@@ -104,6 +104,11 @@ In order for PyBBIO to allow access to certain features, there are some initiali
 
 For full API documentation see: [API documentation](http://www.alexanderhiam.com/code/pybbio/)
 
+##Libraries
+PyBBIO includes its own libraries, which are stored in `PyBBIO/libraries/`. Documentation for these libraries: 
+
+* [BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)
+
 ##Troubleshooting
 Something not working? Chances are I don't know about it yet, so [open an issue](https://github.com/alexanderhiam/PyBBIO/issues) or send me an email at ahiam@marlboro.edu with all the details and I'll do my best to fix it.
 
