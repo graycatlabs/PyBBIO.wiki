@@ -10,6 +10,7 @@ Note that these instructions assume you want PyBBIO/ to live in your home direct
 The first step is to install the dependencies: 
 
     # opkg update && opkg install python-mmap
+    # opkg update && opkg install python-pyserial
 
 Then you'll need to get the code:
 
