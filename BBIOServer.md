@@ -75,15 +75,15 @@ Next we'll make sure the USR3 LED is configured as an output, then we'll add a b
 
 ```python
   pinMode(USR3, OUTPUT)
-  led.add_button("toggle(USR3)", "Toggle USR3 LED", newline=True)
+  led.add_button(lambda: toggle(USR3), "Toggle USR3 LED", newline=True)
 ```
 
 OK, `add_button()` needs a little explaining. Let's take a look at the function definition:
 
 ```python
-  Page.add_monitor(function_str, label, newline=False, pointer=None)
+  Page.add_monitor(function, label, newline=False)
 ```
-The `function_str` argument will be evaluated by the server when the button is pressed. It must either be a call to a standard PyBBIO function, or it can a function defined locally, as long as a pointer to said function is passed as the pointer argument. If the function itself takes an argument, such as toggle() does, its argument cannot be a local variable (e.g. if we had said `LED = USR3`, then created a button and passed it the function string `"toggle(LED)"`, the button would not work). The `label` argument is the button label. `newline` is an optional argument for all of the `Page.add_*()` functions. When True, it will force the object to be placed on a new line on the generated web page, otherwise it will be placed to the right of any previous object. 
+The `function` argument will be called by the server when the button is pressed. Unless you want to call a function that takes no arguments, such as something you've defined, you will most likely need to pass a lambda function. The `label` argument is the button label. `newline` is an optional argument for all of the `Page.add_*()` functions. When True, it will force the object to be placed on a new line on the generated web page, otherwise it will be placed to the right of any previous object. 
 
 The only thing we need to change to use our second page is to pass it to the `server.start()` function along with our home page. Putting it all together we get: 
 
@@ -99,8 +99,7 @@ def setup():
   led = Page("LED Control")
   led.add_text("This page allows control of the on-board LEDs")
   pinMode(USR3, OUTPUT)
-  led.add_button("toggle(USR3)", "Toggle USR3 LED", newline=True)
-
+  led.add_button(lambda: toggle(USR3), "Toggle USR3 LED", newline=True)
   server.start(home, led)
   stop()
 
@@ -117,16 +116,16 @@ When we run this and refresh the web page, we should see our original home page 
 At this point clicking the button will toggle the LED as expected, but it would be nice to have some feedback. To do this we only need one more line of code:
 
 ```python
-  led.add_monitor("pinState(USR3)", "Current state:")
+  led.add_monitor(lambda: pinState(USR3), "Current state:")
 ```
 
-The add monitor function is defined as follows:
+The add_monitor function is defined as follows:
 
 ```python
-Page.add_monitor(self, function_str, label, units='', newline=False, pointer=None)
+Page.add_monitor(self, function, label, units='', newline=False)
 ```
 
-`function_str`, `newline`, and `pointer` are the same as with `add_button()`. `label` is a string displayed before the monitor value, and `units` is an optional string displayed after, so the format on the page will be: `'label' 'value' 'units'`. 
+`function` and `newline` are the same as with `add_button()` (though the function is expected to return something). `label` is a string displayed before the monitor value, and `units` is an optional string displayed after, so the format on the page will be: `'label' 'value' 'units'`. 
 
 So now our program looks something like this:
 
@@ -142,8 +141,8 @@ def setup():
   led = Page("LED Control")
   led.add_text("This page allows control of the on-board LEDs")
   pinMode(USR3, OUTPUT)
-  led.add_button("toggle(USR3)", "Toggle USR3 LED", newline=True)
-  led.add_monitor("pinState(USR3)", "Current state:")
+  led.add_button(lambda: toggle(USR3), "Toggle USR3 LED", newline=True)
+  led.add_monitor(lambda: pinState(USR3), "Current state:")
 
   server.start(home, led)
   stop()
@@ -167,11 +166,7 @@ def ledState(led):
   return 'off'
 ```
 
-Because this function is defined locally and not in the server's scope, we'll have to also pass `add_monitor()` a pointer to it:
- 
-```python
-  led.add_monitor("ledState(USR3)", "Current state:", pointer=ledState)
-```
+And we simply have our lambda function call our `ledState()` instead of PyBBIO's `pinState()`.
 
 So now we have this:
 
@@ -192,8 +187,8 @@ def setup():
   led = Page("LED Control")
   led.add_text("This page allows control of the on-board LEDs")
   pinMode(USR3, OUTPUT)
-  led.add_button("toggle(USR3)", "Toggle USR3 LED", newline=True)
-  led.add_monitor("ledState(USR3)", "Current state:", pointer=ledState)
+  led.add_button(lambda: toggle(USR3), "Toggle USR3 LED", newline=True)
+  led.add_monitor(lambda: ledState(USR3), "Current state:")
 
   server.start(home, led)
   stop()
@@ -218,12 +213,14 @@ def printEntry(text):
 Now let's take a look at the `add_entry()` function definition:
 
 ```python
-Page.add_entry(self, function_str, submit_label, newline=False, pointer=None)
+Page.add_entry(self, function, submit_label, newline=False)
 ```
-`newline`, and `pointer` are the same as above, but the format of `function_str` is slightly different here. The function must take a single argument, and `function_str` must be in the format: `"function(%s)"`, so the server can insert the entry text into the string before evaluating. `submit_label` is the label displayed on the text entry's submit button. We'll add this to our home page:
+`function` is the same as above, with the additional constraint that it must take an argument, so the server can pass it the entry text. `submit_label` is the label displayed on the text entry's submit button.
+
+We'll add the entry to our home page:
 
 ```python
-  home.add_entry("printEntry(%s)", "Submit", newline=True, pointer=printEntry)
+  home.add_entry(lambda entry_text: printEntry(entry_text), "Submit", newline=True)
 ```
 
 So the whole program should look like this:
@@ -244,13 +241,13 @@ def setup():
   server = BBIOServer()
   home = Page("Home")
   home.add_text("This is a test of the BBIOServer library.")
-  home.add_entry("printEntry(%s)", "Submit", newline=True, pointer=printEntry)
+  home.add_entry(lambda entry_text: printEntry(entry_text), "Submit", newline=True)
 
   led = Page("LED Control")
   led.add_text("This page allows control of the on-board LEDs")
   pinMode(USR3, OUTPUT)
-  led.add_button("toggle(USR3)", "Toggle USR3 LED", newline=True)
-  led.add_monitor("ledState(USR3)", "Current state:", pointer=ledState)
+  led.add_button(lambda: toggle(USR3), "Toggle USR3 LED", newline=True)
+  led.add_monitor(lambda: ledState(USR3), "Current state:")
 
   server.start(home, led)
   stop()
