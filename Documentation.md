@@ -27,7 +27,9 @@ You'll probably want to have the BeagleBone [System Reference Manual](http://bea
 ##Libraries
 PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. They may be imported and used after importing PyBBIO.  
 
-[BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)
+[BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)    
+
+[Library development](https://github.com/alexanderhiam/PyBBIO/wiki/Library-development)
 
 ---
 ###Blink
