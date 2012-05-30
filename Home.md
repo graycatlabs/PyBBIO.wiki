@@ -4,7 +4,6 @@ It is designed to mimic the [Arduino](http://arduino.cc) API to create a friendl
 
 ###[Documentation](https://github.com/alexanderhiam/PyBBIO/wiki/Documentation)
 
----
 ##Installing
 Installation is quite simple. It is assumed that your Beaglebone is already set up and configured on your network, and that you have already SSHed onto it. 
 
