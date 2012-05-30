@@ -24,6 +24,9 @@ Sets the state of the given digital pin to the opposite of its current state. Th
 #####digitalRead(gpio_pin)    
 Reads and returns the state of the given digital pin as either **HIGH** or **LOW**. The pin should already be configured as an input.
 
+#####pinState(digital_pin)    
+Returns the current state of a the given digital pin if it is configured as an output, or **None** if it is configured as an input.
+
 ---
 ###Available GPIO pins:
 Pins listed in form:
