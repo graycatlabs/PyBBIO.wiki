@@ -25,5 +25,50 @@ You'll probably want to have the BeagleBone [System Reference Manual](http://bea
 
 ##Libraries
 PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. They may be imported and used after importing PyBBIO.  
+
 [BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)
 
+---
+###Blink
+Let's thoroughly walk through a simple example of blinking a single led:
+
+First, refer to the System Reference Manual to find a digital pin. we'll use GPIO1_16, which is pin 15 on the P9 header. We'll then connect the anode of an LED to this pin, the cathode to one end of a 330 ohm resistor, and the other end of the resistor to ground, which is pin 1 on the P9 header. 
+
+There's only a few lines of code we need to add to the above template to get the LED blinking. First, to keep things straightforward, it's nice to set a variable for the LED instead of passing around GPIO1_16, e.g.:
+
+```python
+LED = GPIO1_16
+```
+Then we'll want to set the LED pin as an output in our setup routine. This is done with the `pinMode()` function:
+```python
+pinMode(LED, OUTPUT)
+```
+To set the state of the LED we could use the `digitalWrite()` function, but since all we're doing is toggling the state of the pin, we can just use the `toggle()` function:
+
+```python
+toggle(LED)
+```
+And we'll also want to add a bit of a time delay into the loop using the `delay()` function so we can actually see the LED blinking; it takes a delay in milliseconds as an argument. 
+
+When we put it all together:
+
+```python
+from bbio import *
+
+LED = USR3
+
+def setup():
+  pinMode(LED, OUTPUT)
+
+def loop():
+  toggle(LED)
+  delay(500)
+
+run(setup, loop)
+```
+Then save and run it; you should see your LED blinking.
+
+Be sure to look through the examples in `PyBBIO/examples/`.
+
+---
+In order for PyBBIO to allow access to certain features, there are some initialization and clean-up requirements. This is easily handled by the run() function when executing a PyBBIO program, but it makes it more tricky to use the library interactively. I'm working on a solution, but for the time being interactive mode is not supported.
