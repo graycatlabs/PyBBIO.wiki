@@ -19,6 +19,7 @@ Unlike the Arduino environment it is not required that there be functions explic
 You'll probably want to have the BeagleBone [System Reference Manual](http://beagleboard.org/static/beaglebone/latest/Docs/Hardware/BONE_SRM.pdf) on hand. Sections 7.13.1 and 7.13.3 show the pins available on the expansion headers; the names under the **SIGNAL NAME** columns are what PyBBIO uses. Not every functionality is supported as of yet, so also refer to the built-ins pages below for supported pins.
 
 ##Built-ins  
+[The Basics](https://github.com/alexanderhiam/PyBBIO/wiki/The-Basics)    
 [Digital I/O](https://github.com/alexanderhiam/PyBBIO/wiki/Digital-IO)  
 [Analog-to-digital converter](https://github.com/alexanderhiam/PyBBIO/wiki/Analog-to-digital-converter)  
 [Serial](https://github.com/alexanderhiam/PyBBIO/wiki/serial)
