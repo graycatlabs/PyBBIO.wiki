@@ -1,0 +1,3 @@
+EventIO provides basic multi-process event-driven programming for PyBBIO. 
+
+Documentation coming...
