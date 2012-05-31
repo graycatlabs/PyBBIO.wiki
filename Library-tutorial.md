@@ -82,7 +82,7 @@ So we'll create the directory **libraries/morse/**, and a file in it called **\_
 from morse import *
 ```
 
-Now for **morse.py**. Let's recall what we want here: a standalone Morse code transmitter, which sets the direction of its dedicated pin, and has **dot()** and **dash()** methods. If you were going to be using this for real, you would probably want certain messages built in, so lets even add an **SOS()** method. This will look something like this:
+Now for **morse.py**. Let's recall what we want here: a standalone Morse code transmitter, which sets the direction of its dedicated pin, and has **dot()** and **dash()** methods. If you were going to be using this for real, you would probably want certain messages built in, so lets even add an **sos()** method. This will look something like this:
 ```python
 from bbio import *
 
