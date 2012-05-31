@@ -28,6 +28,8 @@ You'll probably want to have the BeagleBone [System Reference Manual](http://bea
 PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. They may be imported and used after importing PyBBIO.  
 
 [BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)    
+[EventIO](https://github.com/alexanderhiam/PyBBIO/wiki/EventIO)    
+[SafeProcess](https://github.com/alexanderhiam/PyBBIO/wiki/SafeProcess)    
 
 [Library development](https://github.com/alexanderhiam/PyBBIO/wiki/Library-development)
 
