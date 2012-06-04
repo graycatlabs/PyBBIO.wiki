@@ -1,0 +1,22 @@
+Whether Python is not your language of choice, you don't like PyBBIO, or you're just curious, here's a list of similar projects, organized by language:
+
+####Python:    
+-[mrBBIO](https://github.com/mrichardson23/mrBBIO)    
+-[beaglelib](https://github.com/machina-speculatrix/beaglelib)    
+
+####Javascript (node.js):    
+-[bonescript](https://github.com/jadonk/bonescript)    
+
+####Perl:    
+-[PerlBone](https://github.com/PerlBone/PerlBone)    
+
+####Ruby:    
+-[rbone](https://github.com/majormajors/rbone)    
+
+####C:    
+-[beagleboneIO](https://github.com/justjoheinz/beagleboneIO)    
+-[Beaglebone-CLIB](https://github.com/PlasmaTrout/Beaglebone-CLIB)    
+
+(Let me know if I'm missing any - ahiam@marlboro.edu)
+
+<br />
