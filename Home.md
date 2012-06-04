@@ -4,5 +4,6 @@ It is designed to mimic the [Arduino](http://arduino.cc) API to create a friendl
 
 ###- [Installing, updating and uninstalling](https://github.com/alexanderhiam/PyBBIO/wiki/Installing-PyBBIO)
 ###- [Documentation](https://github.com/alexanderhiam/PyBBIO/wiki/Documentation)
+###- [Similar projects](https://github.com/alexanderhiam/PyBBIO/wiki/Similar-projects)
 
 <br />
