@@ -73,7 +73,7 @@ run(setup, loop)
 ```
 Note that we import **bbio** before **morse_simple**. 
 
-Well, that gets the job done, but what if we wanted to transmit a few different messages all on different pins? We might end up with a global variable for each pin, as well as a **pinMode()** for each in out **setup()** routine. This seems a bit redundant, so it would be nice to have a "Morse code transmitter" object for each, which would set the pin direction for us. This is easily achieved with a [Python class](http://docs.python.org/tutorial/classes.html).
+Well, that gets the job done, but what if we wanted to transmit a few different messages all on different pins? We might end up with a global variable for each pin, as well as a **pinMode()** for each in the **setup()** routine. This seems a bit redundant, so it would be nice to have a "Morse code transmitter" object for each, which would set the pin direction for us. This is easily achieved with a [Python class](http://docs.python.org/tutorial/classes.html).
 
 Before we go any further, while this library works just fine in a single file, or module, it tends to be a bit neater if **libraries/** contains only directories. To do this we use what Python calls a Package. In its simplest form, a Package is just a directory containing a file called **\_\_init\_\_.py**. With this file, the directory, or Package, can be imported just as if it were a .py file, and **\_\_init\_\_.py** will be evaluated automatically. This also provides a place to put any sort of documentation or license files.
 
