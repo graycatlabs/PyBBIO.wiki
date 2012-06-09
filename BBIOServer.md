@@ -1,14 +1,20 @@
-BBIOServer is a dynamic web interface library for PyBBIO. It offers a quick and simple way to create custom GUIs for your BeagleBone. To see it in action, first make sure you've [updated to the most recent version of PyBBIO](https://github.com/alexanderhiam/PyBBIO/wiki/Installing-PyBBIO), then run the example program:
+BBIOServer is a dynamic web interface library for PyBBIO. It offers a quick and simple way to create custom GUIs for your BeagleBone. 
+
+There are two example programs for BBIOServer; one using the default layout, and the other using the mobile device layout. First make sure you've [updated to the most recent version of PyBBIO](https://github.com/alexanderhiam/PyBBIO/wiki/Installing-PyBBIO), then run the example programs:
 
     # cd PyBBIO/examples
     # python BBIOServer_test.py
+
+or
+
+    # python BBIOServer_mobile_test.py
 
 Now open your web browser and navigate to `http://your_beaglebone_ip_address:8000`. Pressing `ctrl-c` will stop the server.
 
 ##API
 Each page of the web interface is created by making a new instance of the **Page** class:    
 ####Page(title, stylesheet="style.css")    
-**title** will be the title of the page and the optional **stylesheet** arguments allows the use of custom CSS stylesheets in the **`BBIOServer/src/`** directory (note that this documentation is based on the default stylesheet).
+**title** will be the title of the page and the optional **stylesheet** argument should point to a CSS stylesheet in the **`BBIOServer/src/`** directory. The default stylesheet is a very basic layout, and is not very mobile device friendly. Also included with the library is a similar stylesheet that gets along nicely with mobile browsers, which may be used by passing in **stylesheet="mobile.css"** when initializing each page.
 
 The content of the page is then created sequentially using these methods:    
 ####Page.add_heading(text)    
@@ -41,7 +47,7 @@ starts the server with the given pages. The navigation bar is created with the p
 This method may be used to stop the server when running in non-blocking mode.
 
 ##Tutorial
-The example program is a bit complicated, so I'll walk through a simpler one:
+The example programs are a bit complicated, so I'll walk through a simpler one:
 
 The first step is to import bbio, then the BBIOServer library:
 
