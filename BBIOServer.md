@@ -1,11 +1,47 @@
-BBIOServer is a dynamic web interface library for PyBBIO. It offers a quick and simple way to create custom GUIs for your Beaglebone. To see it in action, first make sure you've updated to the most recent version of PyBBIO, then run the example program:
+BBIOServer is a dynamic web interface library for PyBBIO. It offers a quick and simple way to create custom GUIs for your BeagleBone. To see it in action, first make sure you've [updated to the most recent version of PyBBIO](https://github.com/alexanderhiam/PyBBIO/wiki/Installing-PyBBIO), then run the example program:
 
-    # cd ~/PyBBIO/examples
+    # cd PyBBIO/examples
     # python BBIOServer_test.py
 
 Now open your web browser and navigate to `http://your_beaglebone_ip_address:8000`. Pressing `ctrl-c` will stop the server.
 
-That program is a bit complicated, though, so let's walk through a simpler example:
+##API
+Each page of the web interface is created by making a new instance of the **Page** class:    
+####Page(title, stylesheet="style.css")    
+**title** will be the title of the page and the optional **stylesheet** arguments allows the use of custom CSS stylesheets in the **`BBIOServer/src/`** directory (note that this documentation is based on the default stylesheet).
+
+The content of the page is then created sequentially using these methods:    
+####Page.add_heading(text)    
+Creates a large header with the given text at the current location on the page.
+
+####Page.add_text(text, newline=False)    
+Adds the given text to the current location on the page. If **newline** = **True** it will be forced to the next line, otherwise it will stack to the right of the previous object if there is room on the page. 
+
+####Page.add_button(function, label, newline=False)    
+Creates a button with the given label at the current location on the page. **function** must be a callable object, and will be called when the button is pressed. If **newline** = **True** it will be forced to the next line, otherwise it will stack to the right of the previous object if there is room on the page.
+
+####Page.add_entry(function, submit_label, newline=False)    
+Creates a text entry and a submit button with the given label at the current location on the page. **function** must be a callable object which takes one argument, and will be called when the button is pressed and will be passed the contents of the entry. If **newline** = **True** it will be forced to the next line, otherwise it will stack to the right of the previous object if there is room on the page.
+
+
+####Page.add_monitor(function, label, units='' newline=False)    
+Adds a label to the current position on the page in the form: "**label value units**" where **value** is the return value of the callable object **function** which will be repeatedly called. If **newline** = **True** it will be forced to the next line, otherwise it will stack to the right of the previous object if there is room on the page.
+
+---
+
+The web server is created using the **BBIOServer** class:    
+####BBIOServer(port=8000, verbose=False, blocking=True)    
+The **port** argument may be used to run the server on a port other than the default of 8000. If **verbose** = **True** a log of every request will be printed. If **blocking** = **False** the server will run in non-blocking mode, meaning the main **loop()** routine will be executed as normal while the server runs in the background.    
+
+The server is then controlled with the following methods:    
+####BBIOServer.start(*pages)    
+starts the server with the given pages. The navigation bar is created with the pages in the same order as they are passed in, and the first page acts as a home page. Once this is called, no new pages can be added.    
+
+####BBIOServer.stop()    
+This method may be used to stop the server when running in non-blocking mode.
+
+##Tutorial
+The example program is a bit complicated, so I'll walk through a simpler one:
 
 The first step is to import bbio, then the BBIOServer library:
 
@@ -14,16 +50,16 @@ from bbio import *
 from BBIOServer import *
 ```
 
-Then, in our setup routine, we need to create an instance of the BBIOServer:
+Then we create an instance of the BBIOServer class:
+
+```python
+server = BBIOServer()
+```
+
+Next, in our setup routine, we need to create a Page object; we'll give it the name "Home":
 
 ```python
 def setup():
-  server = BBIOServer()
-```
-
-Next we need to create a Page object; we'll give it the name "Home":
-
-```python
   home = Page("Home")
 ```
 
@@ -39,14 +75,15 @@ Now we start the server with our home page:
   server.start(home)
 ```
 
-The server is blocking, so our program will hang at this point until the server is stopped with `ctrl-c`, at which point it will continue on, so if we want our program to stop completely we need to use the PyBBIO `stop()` function. Since we have nothing in our `loop()` function, we need to use the pass statement to keep Python happy. Then all that's left to do is to call `run()`. Putting it all together we have:
+The server is blocking, so our program will hang at this point until the server is stopped with `ctrl-c`, at which point it will continue on, so if we want our program to stop completely we need to use the PyBBIO `stop()` function. Since we have nothing in our `loop()` function, we need to use the **pass** statement to keep Python happy. Then all that's left to do is to call `run()`. Putting it all together we have:
 
 ```python
 from bbio import *
 from BBIOServer import *
 
+server = BBIOServer()
+
 def setup():
-  server = BBIOServer()
   home = Page("Home")
   home.add_text("This is a test of the BBIOServer library.")
   server.start(home)
@@ -77,13 +114,7 @@ Next we'll make sure the USR3 LED is configured as an output, then we'll add a b
   pinMode(USR3, OUTPUT)
   led.add_button(lambda: toggle(USR3), "Toggle USR3 LED", newline=True)
 ```
-
-OK, `add_button()` needs a little explaining. Let's take a look at the function definition:
-
-```python
-  Page.add_monitor(function, label, newline=False)
-```
-The `function` argument will be called by the server when the button is pressed. Unless you want to call a function that takes no arguments, such as something you've defined, you will most likely need to pass a lambda function. The `label` argument is the button label. `newline` is an optional argument for all of the `Page.add_*()` functions. When True, it will force the object to be placed on a new line on the generated web page, otherwise it will be placed to the right of any previous object. 
+We use a [lambda expression](http://docs.python.org/reference/expressions.html#lambda) here so we can pass the **USR3** variable to `toggle()`.
 
 The only thing we need to change to use our second page is to pass it to the `server.start()` function along with our home page. Putting it all together we get: 
 
@@ -91,8 +122,9 @@ The only thing we need to change to use our second page is to pass it to the `se
 from bbio import *
 from BBIOServer import *
 
+server = BBIOServer()
+
 def setup():
-  server = BBIOServer()
   home = Page("Home")
   home.add_text("This is a test of the BBIOServer library.")
 
@@ -119,13 +151,7 @@ At this point clicking the button will toggle the LED as expected, but it would 
   led.add_monitor(lambda: pinState(USR3), "Current state:")
 ```
 
-The add_monitor function is defined as follows:
-
-```python
-Page.add_monitor(self, function, label, units='', newline=False)
-```
-
-`function` and `newline` are the same as with `add_button()` (though the function is expected to return something). `label` is a string displayed before the monitor value, and `units` is an optional string displayed after, so the format on the page will be: `'label' 'value' 'units'`. 
+Again using a lambda expression so we can pass the **USR3** variable to the `pinState()` function.
 
 So now our program looks something like this:
 
@@ -133,8 +159,9 @@ So now our program looks something like this:
 from bbio import *
 from BBIOServer import *
 
+server = BBIOServer()
+
 def setup():
-  server = BBIOServer()
   home = Page("Home")
   home.add_text("This is a test of the BBIOServer library.")
 
@@ -174,13 +201,14 @@ So now we have this:
 from bbio import *
 from BBIOServer import *
 
+server = BBIOServer()
+
 def ledState(led):
   if (pinState(led)): 
     return 'on'
   return 'off'
 
 def setup():
-  server = BBIOServer()
   home = Page("Home")
   home.add_text("This is a test of the BBIOServer library.")
 
@@ -210,13 +238,6 @@ def printEntry(text):
   print "Text entered:\n  '%s'" % text
 ```
 
-Now let's take a look at the `add_entry()` function definition:
-
-```python
-Page.add_entry(self, function, submit_label, newline=False)
-```
-`function` is the same as above, with the additional constraint that it must take an argument, so the server can pass it the entry text. `submit_label` is the label displayed on the text entry's submit button.
-
 We'll add the entry to our home page:
 
 ```python
@@ -229,6 +250,8 @@ So the whole program should look like this:
 from bbio import *
 from BBIOServer import *
 
+server = BBIOServer()
+
 def printEntry(text):
   print "Text entered:\n  '%s'" % text
 
@@ -238,7 +261,6 @@ def ledState(led):
   return 'off'
 
 def setup():
-  server = BBIOServer()
   home = Page("Home")
   home.add_text("This is a test of the BBIOServer library.")
   home.add_entry(lambda entry_text: printEntry(entry_text), "Submit", newline=True)
