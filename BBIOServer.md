@@ -11,6 +11,8 @@ or
 
 Now open your web browser and navigate to `http://your_beaglebone_ip_address:8000`. Pressing `ctrl-c` will stop the server.
 
+[Check out the video demo of BBIOServer_mobile_test.py here](http://youtu.be/RjVRVFOoNF4).
+
 ##API
 Each page of the web interface is created by making a new instance of the **Page** class:    
 ####Page(title, stylesheet="style.css")    
