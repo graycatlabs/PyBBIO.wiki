@@ -4,6 +4,12 @@ The simplest functionality that PyBBIO provides access to is the GPIO, or Genera
 **Applying voltages greater than 3.3v to the GPIO pins can cause permanent damage to your BeagleBone!**
 
 ---
+###Example programs:    
+[PyBBIO/examples/blink.py](https://github.com/alexanderhiam/PyBBIO/blob/master/examples/blink.py)    
+[PyBBIO/examples/digitalRead.py](https://github.com/alexanderhiam/PyBBIO/blob/master/examples/digitalRead.py)    
+[PyBBIO/examples/switch.py](https://github.com/alexanderhiam/PyBBIO/blob/master/examples/switch.py)    
+
+---
 ###Constants:  
 **INPUT** - For configuring pin direction; equal to 1.  
 **OUTPUT** - For configuring pin direction; equal to 0.  
