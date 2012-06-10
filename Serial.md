@@ -4,6 +4,11 @@ The BeagleBone's processor includes six UART, or Universal Asynchronous Receiver
 **The BeagleBone's UART modules use 3.3v logic levels; applying voltages greater than 3.3v to the UART pins can cause permanent damage!**
 
 ---
+###Example programs:    
+[PyBBIO/examples/serial_echo.py](https://github.com/alexanderhiam/PyBBIO/blob/master/examples/serial_echo.py)    
+[PyBBIO/examples/serial_server.py](https://github.com/alexanderhiam/PyBBIO/blob/master/examples/serial_server.py) - also uses the [BBIOServer library](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)    
+
+---
 ###Methods:    
 Each of the four serial modules are accessed through pre-initialized objects named **Serial1**, **Serial2**, **Serial4** and **Serial5** (the UART3 RX and TX lines are not available). Each is used with the following methods by calling **`Serialx.method_name()`**.
 
