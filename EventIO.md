@@ -28,6 +28,9 @@ Creates an instance of the **Event** class, which is the most basic of the event
 ####DebouncedEvent(trigger, event, debounce_ms)    
 Creates an instance of the **DebouncedEvent** class. This is the same as the basic Event class with the addition of debouncing: if an event is triggered and re-added to an event loop by returning **EVENT_CONTINUE**, the trigger will be ignored for the given number of milliseconds.
 
+####TimedEvent(event, event_time_ms)    
+Creates an instance of the **TimedEvent** class, which will call **event** after approximately the given number of milliseconds has passed. Note that the more events in an event loop, and the longer the event functions take to return, the less accurate this will be.
+
 ####DigitalTrigger(digital_pin, trigger_state, event, debounce_ms)    
 This inherits from **DebouncedEvent** and is triggered when the state on the given digital pin is equal to **trigger_state** (**HIGH** or **LOW**). It takes care of setting the pin as an input when it is created.
 
