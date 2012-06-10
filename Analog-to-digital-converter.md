@@ -4,6 +4,11 @@ The BeagleBone's processor has a built-in 8-channel 12-bit ADC module. Seven of 
 **Applying voltages greater than 1.8v to the ADC pins can cause permanent damage to your BeagleBone!**
 
 ---
+###Example programs:    
+[PyBBIO/examples/analog_test.py](https://github.com/alexanderhiam/PyBBIO/blob/master/examples/analog_test.py)    
+[PyBBIO/examples/knock.py](https://github.com/alexanderhiam/PyBBIO/blob/master/examples/knock.py)    
+
+---
 ###Functions:  
 #####analogRead(analog_pin)    
 Takes a reading of the given analog pin and returns the 12-bit value.
