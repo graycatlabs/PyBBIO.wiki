@@ -11,10 +11,11 @@ Then you'll need to get the code:
     # cd ~
     # git clone git://github.com/alexanderhiam/PyBBIO.git
 
-The next step is to run the install script:
+As of version 0.4, PyBBIO is contained in a standard Python package, so it is 
+installed using the normal Python way:
 
     # cd PyBBIO
-    # sh install.sh -i
+    # python setup.py install
 
 PyBBIO should now be installed correctly. Run the blink example to make sure all is well:
 
@@ -31,7 +32,19 @@ I am working as fast as I can to add support for many of the features that the B
     # sh install -i
 
 ##Uninstalling
-If you need to uninstall PyBBIO you can use the install.sh script:
+If you need to uninstall PyBBIO you'll need to do so manually. The easiest thing to do is to reinstall it with `python setup.py install` and watch the output for the lines that look like this:
 
-    # cd ~/PyBBIO
-    # sh install.sh -u
+```
+copying build/lib/bbio/__init__.py -> /usr/lib/python2.7/site-packages/bbio
+copying build/lib/bbio/bbio.py -> /usr/lib/python2.7/site-packages/bbio
+copying build/lib/bbio/config.py -> /usr/lib/python2.7/site-packages/bbio
+```
+
+You'll want to remove the bbio package directory, so in this case it would be:
+
+```
+# rm  /usr/lib/python2.7/site-packages/bbio
+# rmdir usr/lib/python2.7/site-packages/bbio
+```
+
+The install path may be different depending on your version of Python.
