@@ -15,7 +15,7 @@ Creates an instance of the **EventLoop** class, which is controlled with the fol
 ####EventLoop.add_event(event)    
 Adds the given event instance to the event loop (see event classes below).
 
-####EventLoop.run()    
+####EventLoop.start()    
 Starts the event handler. Once this is called, no new events can be added.
 
 ---
