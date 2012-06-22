@@ -60,7 +60,7 @@ When we put it all together:
 ```python
 from bbio import *
 
-LED = USR3
+LED = GPIO1_16
 
 def setup():
   pinMode(LED, OUTPUT)
