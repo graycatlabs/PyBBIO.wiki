@@ -6,5 +6,6 @@ It is designed to mimic the [Arduino](http://arduino.cc) API to create a friendl
 ###- [Documentation](https://github.com/alexanderhiam/PyBBIO/wiki/Documentation)
 ###- [Similar projects](https://github.com/alexanderhiam/PyBBIO/wiki/Similar-projects)
 <br />
-PyBBIO works by reading and writing directly to the `/dev/mem` special file, and therefore it needs root privileges to run.
+PyBBIO works by reading and writing directly to the `/dev/mem` special file, and therefore it needs root privileges to run.    
+For more info on the mmap technique used by PyBBIO, check out the tutorial [here](http://www.alexanderhiam.com/tutorials/beaglebone-io-using-python-mmap/). 
 <br />
