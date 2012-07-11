@@ -17,6 +17,9 @@ Whether Python is not your language of choice, you don't like PyBBIO, or you're 
 -[beagleboneIO](https://github.com/justjoheinz/beagleboneIO)    
 -[Beaglebone-CLIB](https://github.com/PlasmaTrout/Beaglebone-CLIB)    
 
+####Golang:    
+-[hwio](https://github.com/mrmorphic/hwio)    
+
 (Let me know if I'm missing any - ahiam@marlboro.edu)
 
 <br />
