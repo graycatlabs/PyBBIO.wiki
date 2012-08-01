@@ -42,9 +42,9 @@ copying build/lib/bbio/config.py -> /usr/lib/python2.7/site-packages/bbio
 
 You'll want to remove the bbio package directory, so in this case it would be:
 
-```
-# rm  /usr/lib/python2.7/site-packages/bbio
-# rmdir usr/lib/python2.7/site-packages/bbio
-```
+
+    # rm  /usr/lib/python2.7/site-packages/bbio
+    # rmdir usr/lib/python2.7/site-packages/bbio
+
 
 The install path may be different depending on your version of Python.
