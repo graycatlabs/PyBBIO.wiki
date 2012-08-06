@@ -17,6 +17,10 @@ installed using the normal Python way:
     # cd PyBBIO
     # python setup.py install
 
+If that complains about the hashlib module and crashes, then you can force it to install by bypassing distutils with the '-f' flag:
+
+    # python setup.py -f install
+
 PyBBIO should now be installed correctly. Run the blink example to make sure all is well:
 
     # cd examples
@@ -29,7 +33,9 @@ I am working as fast as I can to add support for many of the features that the B
 
     # cd ~/PyBBIO
     # git pull
-    # sh install -i
+    # python setup.py install
+
+And like above you may need to add the '-f' flag to the install command.
 
 ##Uninstalling
 If you need to uninstall PyBBIO you'll need to do so manually. The easiest thing to do is to reinstall it with `python setup.py install` and watch the output for the lines that look like this:
