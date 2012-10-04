@@ -22,6 +22,7 @@ You'll probably want to have the BeagleBone [System Reference Manual](http://bea
 [The Basics](https://github.com/alexanderhiam/PyBBIO/wiki/The-Basics)    
 [Digital I/O](https://github.com/alexanderhiam/PyBBIO/wiki/Digital-IO)  
 [Analog-to-digital converter](https://github.com/alexanderhiam/PyBBIO/wiki/Analog-to-digital-converter)  
+[Pulse width modulation](https://github.com/alexanderhiam/PyBBIO/wiki/Pulse-width-modulation)  
 [Serial](https://github.com/alexanderhiam/PyBBIO/wiki/serial)
 
 ##Libraries
