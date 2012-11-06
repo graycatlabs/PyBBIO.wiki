@@ -16,6 +16,8 @@ run(setup, main)
 ```
 Unlike the Arduino environment it is not required that there be functions explicitly named **setup()** and **loop()**, however it is required that **run()** be passed one callable object to be called once, followed by a second callable object to be called repeatedly.
 
+PyBBIO may also be used in the interactive Python interpreter, and will automatically run all initialization when imported and all cleanup when the interpreter exits. 
+
 You'll probably want to have the BeagleBone [System Reference Manual](http://beagleboard.org/static/beaglebone/latest/Docs/Hardware/BONE_SRM.pdf) on hand. Sections 7.13.1 and 7.13.3 show the pins available on the expansion headers; the names under the **SIGNAL NAME** columns are what PyBBIO uses. Not every functionality is supported as of yet, so also refer to the built-ins pages below for supported pins.
 
 ##Built-ins  
@@ -76,5 +78,3 @@ Then save and run it; you should see your LED blinking.
 
 Be sure to look through the examples in `PyBBIO/examples/`.
 
----
-In order for PyBBIO to allow access to certain features, there are some initialization and clean-up requirements. This is easily handled by the run() function when executing a PyBBIO program, but it makes it more tricky to use the library interactively. I'm working on a solution, but for the time being interactive mode is not supported.
