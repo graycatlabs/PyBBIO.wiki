@@ -1,13 +1,13 @@
 PyBBIO's basic routines:
 
 #####run(setup, loop)    
-Pass this your **setup()** and **loop()** functions to start your program.
+Pass this your **setup()** and **loop()** functions to start your program. (Not defined when running PyBBIO in Python's interactive interpreter.)
 
 #####stop()    
-This is the proper way for a PyBBIO program to stop itself, as it ensures the proper cleanup routines are executed.
+A convenient way to have a PyBBIO program stop itself; simply raises a KeyboardInterrupt. (Not defined when running PyBBIO in Python's interactive interpreter.)
 
 #####addToCleanup(routine)    
-Takes a callable object and adds it to PyBBIO's cleanup routines so it will be called after ctrl-c is pressed or stop() is called. This is an easy way to save data to a file, kill a thread, etc.
+Takes a callable object and adds it to PyBBIO's cleanup routines so it will be called after ctrl-c is pressed or stop() is called (or the interpreter exits when running interactively). This is an easy way to save data to a file, kill a thread, etc.
 
 #####millis()    
 Returns roughly the number of milliseconds passed since run() was called. 
