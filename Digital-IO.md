@@ -101,4 +101,4 @@ USR2
 USR3
 ```
 </b>
-Not that the **USR0** LED is used as a system status output on the default Angstrom image, so it's probably not that useful.
+Note that the **USR0** LED is used as a system status output on the default Angstrom image, so it's probably not that useful.
