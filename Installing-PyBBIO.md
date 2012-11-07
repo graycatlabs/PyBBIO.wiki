@@ -24,6 +24,8 @@ PyBBIO should now be installed correctly. Run the blink example to make sure all
 
 And confirm that the LEDs next to the Ethernet jack labelled USR2 and USR3 are blinking back and forth. 
 
+Some PyBBIO libraries may have additional dependencies, so be sure to check their documentation pages.
+ 
 ##Updating
 I am working as fast as I can to add support for many of the features that the Beablebone's AM3359 processor has to offer, so you'll want to make sure your version is up to date. Thanks to git this is a very simple process:
 
