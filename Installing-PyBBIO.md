@@ -36,19 +36,7 @@ I am working as fast as I can to add support for many of the features that the B
 And like above you may need to add the '-f' flag to the install command.
 
 ##Uninstalling
-If you need to uninstall PyBBIO you'll need to do so manually. The easiest thing to do is to reinstall it with `python setup.py install` and watch the output for the lines that look like this:
+If you need to uninstall PyBBIO you'll need to do so manually. You'll want to remove the bbio package directory as well as the egg:
 
-```
-copying build/lib/bbio/__init__.py -> /usr/lib/python2.7/site-packages/bbio
-copying build/lib/bbio/bbio.py -> /usr/lib/python2.7/site-packages/bbio
-copying build/lib/bbio/config.py -> /usr/lib/python2.7/site-packages/bbio
-```
+    # rm -rf /usr/lib/python2.7/site-packages/bbio /usr/lib/python2.7/site-packages/PyBBIO*
 
-You'll want to remove the bbio package directory, so in this case it would be:
-
-
-    # rm  /usr/lib/python2.7/site-packages/bbio
-    # rmdir usr/lib/python2.7/site-packages/bbio
-
-
-The install path may be different depending on your version of Python.
