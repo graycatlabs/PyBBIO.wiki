@@ -31,7 +31,7 @@ You'll probably want to have the BeagleBone [System Reference Manual](http://bea
 ##Libraries
 PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. They may be imported and used after importing PyBBIO.  
 
-[ADS786x](https://github.com/alexanderhiam/PyBBIO/wiki/ADS786x)
+[ADS786x](https://github.com/alexanderhiam/PyBBIO/wiki/ADS786x)  
 [BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)    
 [DACx311](https://github.com/alexanderhiam/PyBBIO/wiki/DACx311)  
 [EventIO](https://github.com/alexanderhiam/PyBBIO/wiki/EventIO)    
