@@ -35,6 +35,7 @@ PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. 
 [BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)    
 [DACx311](https://github.com/alexanderhiam/PyBBIO/wiki/DACx311)  
 [EventIO](https://github.com/alexanderhiam/PyBBIO/wiki/EventIO)    
+[MAX31855](https://github.com/alexanderhiam/PyBBIO/wiki/MAX31855)  
 [SafeProcess](https://github.com/alexanderhiam/PyBBIO/wiki/SafeProcess)    
 [Servo](https://github.com/alexanderhiam/PyBBIO/wiki/Servo)    
 
