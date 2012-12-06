@@ -25,12 +25,14 @@ You'll probably want to have the BeagleBone [System Reference Manual](http://bea
 [Digital I/O](https://github.com/alexanderhiam/PyBBIO/wiki/Digital-IO)  
 [Analog-to-digital converter](https://github.com/alexanderhiam/PyBBIO/wiki/Analog-to-digital-converter)  
 [Pulse width modulation](https://github.com/alexanderhiam/PyBBIO/wiki/Pulse-width-modulation)  
-[Serial](https://github.com/alexanderhiam/PyBBIO/wiki/serial)
+[Serial](https://github.com/alexanderhiam/PyBBIO/wiki/serial)  
+[Software SPI](https://github.com/alexanderhiam/PyBBIO/wiki/Software-SPI)
 
 ##Libraries
 PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. They may be imported and used after importing PyBBIO.  
 
 [BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)    
+[DACx311](https://github.com/alexanderhiam/PyBBIO/wiki/DACx311)  
 [EventIO](https://github.com/alexanderhiam/PyBBIO/wiki/EventIO)    
 [SafeProcess](https://github.com/alexanderhiam/PyBBIO/wiki/SafeProcess)    
 [Servo](https://github.com/alexanderhiam/PyBBIO/wiki/Servo)    
@@ -78,4 +80,3 @@ run(setup, loop)
 Then save and run it; you should see your LED blinking.
 
 Be sure to look through the examples in `PyBBIO/examples/`.
-
