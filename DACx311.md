@@ -1,4 +1,4 @@
-DACx311 is a library for PyBBIO to interface with TI's DACx311 series digital-to-analog converters:
+DACx311 is a library for PyBBIO to interface with TI's [DACx311](http://www.ti.com/product/dac5311) series digital-to-analog converters:
  * DAC5311 - 8-bit
  * DAC6311 - 10-bit
  * DAC7311 - 12-bit
