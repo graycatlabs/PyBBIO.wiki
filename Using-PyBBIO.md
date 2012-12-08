@@ -23,7 +23,7 @@ PyBBIO may also be used in the interactive Python interpreter, and will automati
 ###Blink
 Let's thoroughly walk through a simple example of blinking a single led:
 
-First, refer to the System Reference Manual to find a digital pin. we'll use GPIO1_16, which is pin 15 on the P9 header. We'll then connect the anode of an LED to this pin, the cathode to one end of a 330 ohm resistor, and the other end of the resistor to ground, which is pin 1 on the P9 header. 
+First, refer to the pinout [here](https://github.com/alexanderhiam/PyBBIO/wiki) to find a digital pin. we'll use GPIO1_16, which is pin 15 on the P9 header. We'll then connect the anode of an LED to this pin, the cathode to one end of a 330 ohm resistor, and the other end of the resistor to ground, which is pin 1 on the P9 header. 
 
 There's only a few lines of code we need to add to the above template to get the LED blinking. First, to keep things straightforward, it's nice to set a variable for the LED instead of passing around GPIO1_16, e.g.:
 
