@@ -105,7 +105,7 @@ run(setup, loop)
 
 If you run this and navigate to `http://your_beaglebone_ip_address:8000` in your web browser, you should see something like this:
 
-![BBIOServer 1](http://www.alexanderhiam.com/images/BBIOServer-1.png)
+![BBIOServer 1](http://www.alexanderhiam.com/wp-content/uploads/2012/12/BBIOServer-1.png)
 
 Note that port 8000 is the default, but any port number can be specified when creating the server, e.g. `server = BBIOServer(1234)`.
 
@@ -151,7 +151,7 @@ run(setup, loop)
 
 When we run this and refresh the web page, we should see our original home page with a new a link in the sidebar to our led control page. If you follow the link you should see this:
 
-![BBIOServer 2](http://www.alexanderhiam.com/images/BBIOServer-2.png)
+![BBIOServer 2](http://www.alexanderhiam.com/wp-content/uploads/2012/12/BBIOServer-2.png)
 
 At this point clicking the button will toggle the LED as expected, but it would be nice to have some feedback. To do this we only need one more line of code:
 
@@ -190,7 +190,7 @@ run(setup, loop)
 
 Which results in this page:
 
-![BBIOServer 3](http://www.alexanderhiam.com/images/BBIOServer-3.png)
+![BBIOServer 3](http://www.alexanderhiam.com/wp-content/uploads/2012/12/BBIOServer-3.png)
 
 This gets the job done, but it sure would look nicer if it said 'on' and 'off' instead of '1' and '0'. To do this we're going to have to define our own function, something like this:
 
@@ -237,7 +237,7 @@ run(setup, loop)
 
 Which looks a bit nicer:
 
-![BBIOServer 4](http://www.alexanderhiam.com/images/BBIOServer-4.png)
+![BBIOServer 4](http://www.alexanderhiam.com/wp-content/uploads/2012/12/BBIOServer-4.png)
 
 There's one more page element that we haven't used, which is the text entry. To use an entry, we're going to need to define a new function to handle the text entered. To keep it simple we'll just print the submitted text to the terminal:
 
@@ -290,8 +290,8 @@ run(setup, loop)
 
 When we refresh and head back to the home page, we should see something like this:
 
-![BBIOServer 5](http://www.alexanderhiam.com/images/BBIOServer-5.png)
+![BBIOServer 5](http://www.alexanderhiam.com/wp-content/uploads/2012/12/BBIOServer-5.png)
 
 And when we enter some text and hit submit we should see the text appear in our terminal:
 
-![BBIOServer 6](http://www.alexanderhiam.com/images/BBIOServer-6.png)
+![BBIOServer terminal](http://www.alexanderhiam.com/wp-content/uploads/2012/12/BBIOServer-terminal.png)
