@@ -33,8 +33,6 @@ I am working as fast as I can to add support for many of the features that the B
     # git pull
     # python setup.py install
 
-And like above you may need to add the '-f' flag to the install command.
-
 ##Uninstalling
 If you need to uninstall PyBBIO you'll need to do so manually. You'll want to remove the bbio package directory as well as the egg:
 
