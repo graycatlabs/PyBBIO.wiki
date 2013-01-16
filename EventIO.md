@@ -31,8 +31,8 @@ Creates an instance of the **DebouncedEvent** class. This is the same as the bas
 ####TimedEvent(event, event_time_ms)    
 Creates an instance of the **TimedEvent** class, which will call **event** after approximately the given number of milliseconds has passed. Note that the more events in an event loop, and the longer the event functions take to return, the less accurate this will be.
 
-####DigitalTrigger(digital_pin, trigger_state, event, debounce_ms)    
-This inherits from **DebouncedEvent** and is triggered when the state on the given digital pin is equal to **trigger_state** (**HIGH** or **LOW**). It takes care of setting the pin as an input when it is created.
+####DigitalTrigger(digital_pin, trigger_state, event, debounce_ms, pull=0)    
+This inherits from **DebouncedEvent** and is triggered when the state on the given digital pin is equal to **trigger_state** (**HIGH** or **LOW**). It takes care of setting the pin as an input with the given pullup/pulldown resistor setting when it is created.
 
 ####AnalogLevel(analog_pin, threshold, event, direction=1, n_points=4)    
 If **direction** = **1** this event is triggered when the value on the given analog pin is above the given **threshold**. If **direction** = **-1** it is triggered when below **threshold**. It performs a running average using **n_points** samples to smooth hysteresis, or uses a single sample if **n_points** = **1**.
