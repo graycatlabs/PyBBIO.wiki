@@ -5,7 +5,7 @@ There is an example program at [PyBBIO/examples/Servo_sweep.py](https://github.c
 ## API:  
 
 ### Servo(pwm_pin=None, pwm_freq=50, min_ms=0.5, max_ms=2.4)  
-This creates an instance of the Servo class. **pwm_pin** can be one of **PWM1A**, **PWM1B**, **PWM2A** or **PWM2B**, and if given Servo.attach(**pwm_pin**) will be called. The optional argument **pwm_freq** is the PWM frequency in Hertz, which is 50Hz for most servos. The optional **min_ms** and **max_ms** are the duration of the high pulse to indicate 0 and 180 degrees respectively. These values may need some tweaking to get the full range depending on the servo.
+This creates an instance of the Servo class. **pwm_pin** can be one of **PWM1A**, **PWM1B**, **PWM2A** or **PWM2B**, and if given **Servo.attach(pwm_pin)** will be called. The optional argument **pwm_freq** is the PWM frequency in Hertz, which is 50Hz for most servos. The optional **min_ms** and **max_ms** are the duration of the high pulse to indicate 0 and 180 degrees respectively. These values may need some tweaking to get the full range depending on the servo.
 
 ##### attach(self, pwm_pin)  
 Attaches the servo object to the given pin. This must be called if no pin was passed in when the Servo class was initialized, and can also be used to change pins.  
