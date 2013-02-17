@@ -4,7 +4,13 @@ Note that these instructions assume you want PyBBIO/ to live in your home direct
 
 The first step is to install the dependencies: 
 
+On Angstrom:
+
     # opkg update && opkg install python-distutils python-mmap python-pyserial
+
+On Ubuntu:
+
+    # apt-get update && apt-get install python-serial
 
 Then you'll need to get the code:
 
