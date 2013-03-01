@@ -16,7 +16,7 @@ run(setup, main)
 ```
 Unlike the Arduino environment it is not required that there be functions explicitly named **setup()** and **loop()**, however it is required that **run()** be passed one callable object to be called once, followed by a second callable object to be called repeatedly.
 
-It is also possible to use PyBBIO without folling the **setup - loop** model, in which case the setup and cleanup routines must be called manually when the program starts and exits:
+It is also possible to use PyBBIO without following the **setup - loop** model, in which case the setup and cleanup routines must be called manually when the program starts and exits:
 
 ```python
 import bbio
