@@ -9,8 +9,8 @@ It is modeled after the [Arduino](http://arduino.cc) API so as to create a frien
 
 ## BeagleBone Pinout  
 
-<a href="http://www.alexanderhiam.com/wp-content/uploads/2013/01/beaglebone_pinout1.png">
-<img src="http://www.alexanderhiam.com/wp-content/uploads/2013/01/beaglebone_pinout1.png" alt="BeagleBone pinout" width="600px" />
+<a href="http://www.alexanderhiam.com/wp-content/uploads/2013/06/beaglebone_pinout.png">
+<img src="http://www.alexanderhiam.com/wp-content/uploads/2013/06/beaglebone_pinout.png" alt="BeagleBone pinout" width="600px" />
 </a>
 <br /><br />
 This image shows all the pins currently supported by PyBBIO, color coded by type, and each with the same name as its pin constant.<br />
