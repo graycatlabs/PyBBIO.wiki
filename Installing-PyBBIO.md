@@ -6,7 +6,7 @@ The first step is to install the dependencies:
 
 On Angstrom:
 
-    # opkg update && opkg install python-distutils python-mmap python-pyserial
+    # opkg update && opkg install python-distutils python-setuptools python-mmap python-pyserial
 
 On Ubuntu:
 
@@ -43,4 +43,3 @@ I am working as fast as I can to add support for many of the features that the B
 If you need to uninstall PyBBIO you'll need to do so manually. You'll want to remove the bbio package directory as well as the egg:
 
     # rm -rf /usr/lib/python2.7/site-packages/bbio /usr/lib/python2.7/site-packages/PyBBIO*
-
