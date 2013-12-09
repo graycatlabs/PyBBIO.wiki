@@ -40,6 +40,19 @@ I am working as fast as I can to add support for many of the features that the B
     # python setup.py install
 
 ##Uninstalling
-If you need to uninstall PyBBIO you'll need to do so manually. You'll want to remove the bbio package directory as well as the egg:
+PyBBIO can be uninstalled using pip. To install pip on Angstrom:
+
+    # opkg install python-pip
+
+To install pip on Debian/Ubuntu:
+
+    # apt-get install python-pip
+
+Then to uninstall PyBBIO:
+
+    # pip uninstall PyBBIO
+
+You can also uninstall PyBBIO manually by removing the bbio package directory as well as the egg:
 
     # rm -rf /usr/lib/python2.7/site-packages/bbio /usr/lib/python2.7/site-packages/PyBBIO*
+
