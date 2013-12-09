@@ -1,5 +1,5 @@
 <br />
-
+PyBBIO includes some basic digital interrupt functionality through [epoll](http://en.wikipedia.org/wiki/Epoll). This allows user functions to be automatically called when the kernel detects changes on any of the GPIO pins. 
 
 **Applying voltages greater than 3.3v to the GPIO pins can cause permanent damage to your BeagleBone!**
 
