@@ -11,7 +11,8 @@ The BeagleBone's processor has a built-in 8-channel 12-bit ADC module. Seven of 
 ---
 ###Functions:  
 #####analogRead(analog_pin)    
-Takes a reading of the given analog pin and returns the 12-bit value.
+Takes a reading of the given analog pin and returns the 12-bit value.  
+**Note**: currently on the BeagleBone Black and kernels >= 3.8, this instead returns the voltage in millivolts on the given pin.
 
 #####inVolts(adc_value, bits=12, vRef=1.8)    
 Converts the given ADC value to a voltage, according to the given number of bits and reference voltage, and returns it. The default values match the built-in ADC.
