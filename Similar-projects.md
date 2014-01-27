@@ -16,6 +16,7 @@ Whether Python is not your language of choice, you don't like PyBBIO, or you're 
 ####C:    
 -[beagleboneIO](https://github.com/justjoheinz/beagleboneIO)    
 -[Beaglebone-CLIB](https://github.com/PlasmaTrout/Beaglebone-CLIB)    
+-[Userspace Arduino](https://github.com/prpplague/Userspace-Arduino)
 
 ####Go:    
 -[hwio](https://github.com/mrmorphic/hwio)    
