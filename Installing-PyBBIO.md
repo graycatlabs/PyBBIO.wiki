@@ -12,7 +12,18 @@ On Ubuntu:
 
     # apt-get update && apt-get install python-serial
 
-Then you'll need to get the code:
+If you are using a BeagleBone Black you will also need the Device Tree compiler. Try:
+
+    # which dtc
+
+If nothing is printed, install dtc:
+
+    # cd /tmp/
+    # wget -c https://raw.github.com/RobertCNelson/tools/master/pkgs/dtc.sh 
+    # chmod +x dtc.sh 
+    # ./dtc.sh 
+
+Then you'll need to get the PyBBIO code:
 
     # cd ~
     # git clone git://github.com/alexanderhiam/PyBBIO.git
@@ -55,4 +66,3 @@ Then to uninstall PyBBIO:
 You can also uninstall PyBBIO manually by removing the bbio package directory as well as the egg:
 
     # rm -rf /usr/lib/python2.7/site-packages/bbio /usr/lib/python2.7/site-packages/PyBBIO*
-
