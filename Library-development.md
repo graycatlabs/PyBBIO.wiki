@@ -11,4 +11,4 @@ Wrote a cool library that should be part of PyBBIO? Great! First, you should mak
 * If it has its own license it can be sublicensed by the Apache 2.0 license.
 * The code is **neat** and **commented**! 
 
-The best way to submit a library is to [fork](http://help.github.com/fork-a-repo/) PyBBIO, add your library, then send a [pull request](http://help.github.com/send-pull-requests/), though you can also just email it to me at ahiam@marlboro.edu and I'll add it. 
+The best way to submit a library is to [fork](http://help.github.com/fork-a-repo/) PyBBIO, add your library, then send a [pull request](http://help.github.com/send-pull-requests/), though you can also just email it to me at hiamalexander@gmail.com and I'll add it. 
