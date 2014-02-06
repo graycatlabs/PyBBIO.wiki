@@ -10,7 +10,7 @@ On Angstrom:
 
 On Ubuntu:
 
-    # apt-get update && apt-get install python-serial python-setuptools
+    # apt-get update && apt-get install python-serial python-setuptools python-dev
 
 If you are using a BeagleBone Black you will also need the Device Tree compiler. Try:
 
