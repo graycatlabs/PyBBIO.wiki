@@ -32,3 +32,6 @@ Some pins have more than one possible function. These pins can only be in one co
 PyBBIO works by reading and writing directly to the `/dev/mem` special file, and therefore it needs root privileges to run.    
 For more info on the mmap technique used by PyBBIO, check out the tutorial [here](http://www.alexanderhiam.com/tutorials/beaglebone-io-using-python-mmap/). 
 <br />
+
+---
+If you'd like to help get ideas together to propose for the 2014 Google Summer of Code head on over to the [GSoC 2014 ideas](https://github.com/alexanderhiam/PyBBIO/wiki/GSoC-2014-ideas) page.
