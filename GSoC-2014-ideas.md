@@ -1,0 +1,16 @@
+The purpose of this page is to collect ideas for new features and improvements to PyBBIO that can be proposed as projects for the 2014 Google Summer of Code under the BeagelBoard.org organization. 
+
+Anyone is welcome to add to the list. 
+
+###Ideas   
+ * SPI library
+ * I2C library
+ * Peripheral device libraries (external sensors, displays, etc.)
+   * XBee?
+   * LCD?
+   * ...
+ * "Internet Of Things" helper libraries
+   * ...
+ * Project examples (bigger than just API demos)
+   * ...
+ * [Fritzing](http://fritzing.org/) diagrams for example programs
