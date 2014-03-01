@@ -5,6 +5,7 @@ Anyone is welcome to add to the list, just click the 'Edit Page' button. The pag
 ###Ideas   
  * SPI library
  * I2C library
+ * PRUSS library?
  * Peripheral device libraries (external sensors, displays, etc.)
    * XBee?
    * LCD?
