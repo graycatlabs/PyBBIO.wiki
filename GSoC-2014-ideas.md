@@ -1,4 +1,4 @@
-The purpose of this page is to collect ideas for new features and improvements to PyBBIO that can be proposed as projects for the 2014 Google Summer of Code under the BeagelBoard.org organization. 
+The purpose of this page is to collect ideas for new features and improvements to PyBBIO that can be proposed as projects for the [2014 Google Summer of Code](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) under the BeagelBoard.org organization. 
 
 Anyone is welcome to add to the list, just click the 'edit' button. The page uses the [Markdown](http://daringfireball.net/projects/markdown/) format.
 
