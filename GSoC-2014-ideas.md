@@ -13,6 +13,9 @@ Anyone is welcome to add to the list, just click the 'Edit Page' button (you'll 
  * "Internet Of Things" helper libraries
    * ...
  * Project examples (bigger than just API demos)
+   * Toaster oven reflow controller: https://github.com/alexanderhiam/toasterReflow
+     * Convert to hardware SPI library (once it's written!)
+     * Clean up!
    * ...
  * [Fritzing](http://fritzing.org/) diagrams for example programs
  * Packaging PyBBIO for apt-get/opkg distribution (`libraries/` directory location)
