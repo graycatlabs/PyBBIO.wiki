@@ -12,8 +12,11 @@ Anyone is welcome to add to the list, just click the 'Edit Page' button (you'll 
  * Peripheral device libraries (external sensors, displays, etc.)
    * XBee?
    * LCD?
+   * bluetooth integration (pybluez)
    * ...
  * "Internet Of Things" helper libraries
+   * data acquisition libraries
+   * better support for PyBBIO-server module 
    * ...
  * Project examples (bigger than just API demos)
    * Toaster oven reflow controller: https://github.com/alexanderhiam/toasterReflow
