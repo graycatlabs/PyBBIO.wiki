@@ -3,21 +3,33 @@ The purpose of this page is to collect ideas for new features and improvements t
 Anyone is welcome to add to the list, just click the 'Edit Page' button (you'll need to be logged into Github). The page uses the [Markdown](http://daringfireball.net/projects/markdown/) format.
 
 ###Ideas   
- * SPI library
- * I2C library
+ * SPI 
  * CAN
  * eQEP
  * GPMC
  * PRUSS library?
  * Peripheral device libraries (external sensors, displays, etc.)
-   * XBee?
-   * LCD?
+   * Radios
+     * XBee
+     * Roving Networks modules (RN-42, RN-171, etc.)
+   * LCDs
+     * HD4780
+     * KS0108
+     * Nokia 5110
+   * Sensors
+     * TMP36/LM35
+     * LPY503 Gyro
+     * MQ gas sensor series
+     * Proximity
+       * Ultrasonic
+       * IR
    * bluetooth integration (pybluez)
    * Camera
  * "Internet Of Things" helper libraries
    * data acquisition libraries
    * better support for PyBBIO-server module 
-   * ...
+   * Xively
+   * Freeboard
  * Project examples (bigger than just API demos)
    * Toaster oven reflow controller: https://github.com/alexanderhiam/toasterReflow
      * Convert to hardware SPI library (once it's written!)
