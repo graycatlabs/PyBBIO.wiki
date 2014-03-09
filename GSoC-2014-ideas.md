@@ -37,3 +37,4 @@ Anyone is welcome to add to the list, just click the 'Edit Page' button (you'll 
    * ...
  * [Fritzing](http://fritzing.org/) diagrams for example programs
  * Packaging PyBBIO for apt-get/opkg distribution (`libraries/` directory location)
+ * Automated tests for pyBBIO (interconnecting 2 BB boards together)
