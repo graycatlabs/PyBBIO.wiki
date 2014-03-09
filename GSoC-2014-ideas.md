@@ -23,8 +23,9 @@ Anyone is welcome to add to the list, just click the 'Edit Page' button (you'll 
      * Proximity
        * Ultrasonic
        * IR
+   * GSM/GPRS modem
    * bluetooth integration (pybluez)
-   * Camera
+   * Cameras (webcam, IP cameras)
  * "Internet Of Things" helper libraries
    * data acquisition libraries
    * better support for PyBBIO-server module 
