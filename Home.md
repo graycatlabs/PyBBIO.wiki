@@ -34,4 +34,7 @@ For more info on the mmap technique used by PyBBIO, check out the tutorial [here
 <br />
 
 ---
-If you'd like to help get ideas together to propose for the 2014 Google Summer of Code head on over to the [GSoC 2014 ideas](https://github.com/alexanderhiam/PyBBIO/wiki/GSoC-2014-ideas) page.
+
+PyBBIO is part of GSoC 2014 under BeagleBoard.org! Check out Rekha's progress as she adds many cool new features [here](https://github.com/alexanderhiam/PyBBIO/wiki/GSoC-2014). 
+
+And be sure to check out all the other cool BeagleBoard.org GSoC 2014 projects on [elinux.org](http://elinux.org/BeagleBoard/GSoC/2014_Projects).
