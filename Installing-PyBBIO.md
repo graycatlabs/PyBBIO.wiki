@@ -16,7 +16,7 @@ If you are using a BeagleBone Black you will also need the Device Tree compiler.
 
     # which dtc
 
-If nothing is printed, install dtc:
+If nothing is printed, install dtc. Do not install it from (debain or ubuntu) repository or you get `dtc: invalid option — ‘@’` install instead the github version: 
 
     # cd /tmp/
     # wget -c https://raw.github.com/RobertCNelson/tools/master/pkgs/dtc.sh 
