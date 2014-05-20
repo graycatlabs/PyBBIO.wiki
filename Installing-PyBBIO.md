@@ -6,11 +6,11 @@ The first step is to install the dependencies:
 
 On Angstrom:
 
-    # opkg update && opkg install python-distutils python-setuptools python-mmap python-pyserial, python-smbus
+    # opkg update && opkg install python-distutils python-setuptools python-mmap python-pyserial python-smbus
 
 On Debian or Ubuntu:
 
-    # apt-get update && apt-get install python-serial python-setuptools python-dev, python-smbus
+    # apt-get update && apt-get install python-serial python-setuptools python-dev python-smbus
 
 If you are using a BeagleBone Black you will also need the Device Tree compiler. Try:
 
