@@ -10,6 +10,10 @@ i2c-0 is used for eeprom access so its not useable
 The 2 I2C buses are accessed through pre-initialized objects named Wire1 and Wire2
 Each is used with the following methods by calling `Wire1.method-name()` or `Wire2.method-name()`
 
+
+***
+
+
 #Functions
 
 ## begin(self):
