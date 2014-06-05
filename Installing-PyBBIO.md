@@ -36,7 +36,7 @@ installed using the normal Python way:
 
 PyBBIO should now be installed correctly. Run the blink example to make sure all is well:
 
-    # cd examples
+    # cd PyBBIO/examples
     # python blink.py
 
 And confirm that the LEDs next to the Ethernet jack labelled USR2 and USR3 are blinking back and forth. 
