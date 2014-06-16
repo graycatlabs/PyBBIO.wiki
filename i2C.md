@@ -2,8 +2,8 @@ This library allows you to communicate with I2C devices.
 The BeagleBone Black (BBB) has three I2C buses.
  
  * i2c0: Not exposed in the expansion headers
- * i2c1: pins P9 17,18 (and 24,26)
- * i2c2: pins P9 19,20 (and 21,22)
+ * i2c1: pins P9 17--clock, 18--data (and 24,26)
+ * i2c2: pins P9 19--clock, 20--data (and 21,22)
 
 i2c-0 is used for eeprom access so its not useable
  
