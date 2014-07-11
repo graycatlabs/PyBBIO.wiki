@@ -16,11 +16,11 @@ Each is used with the following methods by calling `Wire1.method-name()` or `Wir
 
 #Functions
 
-## begin(self):
+## begin():
    
 Initializes the I2C bus with BBB as master.
 	
-## write(self, addr, reg, val):
+## write(addr, reg, val):
  
 Writes value 'val' to address 'addr'
 addr : integer between (0-127) - Address of slave device
@@ -28,13 +28,13 @@ reg : register of the slave device you want to write to
 val : string, integer or list - if list, writes each value in the list
 returns number of bytes written
 	
-## _format(self, val):
+## _format(val):
 
 Used to format values given to write into reqd format 
 val : string or list (of integers or strings)
 returns : list of integers, if bad paramater - returns None
         
-## read(self, addr, reg, size=1):
+## read(addr, reg, size=1):
         
 Reads 'size' number of bytes from slave device 'addr'
 addr : integer between (0-127) - Address of slave device
@@ -47,13 +47,13 @@ returns an int if size is 1; else list of integers
         
 BBB exits the bus
 	
-## _process(self, val):
+## _process(val):
         
 Internal function to handle datatype conversions while writing to the devices
 val - some object
 returns a processed val that can be written to the I2C device
  
-## prints(self, addr, string):
+## prints(addr, string):
          
 prints a string to the device with address 'addr' 
 addr : integer(0-127) - address of slave device
