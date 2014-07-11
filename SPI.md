@@ -9,3 +9,5 @@ Each is used with the following methods by calling `SPI0.begin()` and 'SPI1.begi
 
 ##
 ##
+##
+##
