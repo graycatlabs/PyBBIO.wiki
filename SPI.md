@@ -1,7 +1,17 @@
-This library allows you to communicate with SPI devices. The BeagleBone Black (BBB) has two I2C buses.
+This library allows you to communicate with SPI devices. The BeagleBone Black (BBB) has two SPI buses.
+#######SPI0 : 
+CS   P9_17<br> 
+DO   P9_21<br>
+DI   P9_18<br>
+SCLK P9_22<br>
+#######SPI1 : 
+CS   P9_17<br> 
+DO   P9_21<br>
+DI   P9_18<br>
+SCLK P9_22<br>
 
 The 2 SPI buses are accessed through pre-initialized objects named SPI0 and SPI1.
-Each is used with the following methods by calling `SPI0.begin()` and 'SPI1.begin()'.
+Each is used with the following methods by calling `SPI0.begin()` and `SPI1.begin()`.
 
 
 ***
@@ -51,14 +61,13 @@ Returns the mode of SPI device.
 
 #### SPIx.setBitOrder(chip_select,order)
 Sets the BitOrder of the SPI device specified by chip_select to LSB First or MSB First.
-order must be either LSBFIRST or MSBFIRST
+order must be either LSBFIRST or MSBFIRST.
+Default is MSBFIRST.
+NOTE : SPIx.getBitOrder(MSBFIRST) gives an error.
 Returns the mode of SPI device. 
 
 #### SPIx.getBitOrder(chip_select)
-Gets the Bit Order of the SPI device specified by chip_select to LSBFIRST or MSBFIRST.
-Default is MSBFIRST.
-NOTE : SPIx.getBitOrder(MSBFIRST) gives an error.
-Returns the Bit Order of SPI device. 
+Returns the Bit Order of SPI device specified by chip_select.
 
 #### SPIx.setMaxFreq(chip_select,freq)
 Sets the maximum frequency of the SPI device specified by chip_select to freq in HZ.
