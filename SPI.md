@@ -1,14 +1,15 @@
 This library allows you to communicate with SPI devices. The BeagleBone Black (BBB) has two SPI buses.
 #######SPI0 : 
-CS   P9_17<br> 
-MISO P9_21<br>
-MOSI P9_18<br>
-SCLK P9_22<br>
+CS0  P9_17  
+MISO P9_21  
+MOSI P9_18  
+SCLK P9_22  
 #######SPI1 : 
-CS   P9_28<br> 
-MISO P9_29<br>
-MOSI P9_30<br>
-SCLK P9_31<br>
+CS0  P9_28   
+CS1  P9_42  
+MISO P9_29  
+MOSI P9_30  
+SCLK P9_31  
 
 The 2 SPI buses are accessed through pre-initialized objects named SPI0 and SPI1.
 Each is used with the following methods by calling `SPI0.begin()` and `SPI1.begin()`.
