@@ -5,6 +5,7 @@
 [Pulse width modulation](https://github.com/alexanderhiam/PyBBIO/wiki/Pulse-width-modulation)  
 [Interrupts](https://github.com/alexanderhiam/PyBBIO/wiki/Interrupts)  
 [Serial](https://github.com/alexanderhiam/PyBBIO/wiki/serial)  
+[SPI](https://github.com/alexanderhiam/PyBBIO/wiki/SPI)  
 [Software SPI](https://github.com/alexanderhiam/PyBBIO/wiki/Software-SPI)  
 [I2C](https://github.com/alexanderhiam/PyBBIO/wiki/i2C)
 
@@ -18,6 +19,8 @@ PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. 
 [MAX31855](https://github.com/alexanderhiam/PyBBIO/wiki/MAX31855)  
 [SafeProcess](https://github.com/alexanderhiam/PyBBIO/wiki/SafeProcess)    
 [Servo](https://github.com/alexanderhiam/PyBBIO/wiki/Servo)    
+[RataryEncoder](https://github.com/alexanderhiam/PyBBIO/wiki/RotaryEncoder)  
+[ADT7310](https://github.com/alexanderhiam/PyBBIO/wiki/ADT7310)  
 
 -[Library development](https://github.com/alexanderhiam/PyBBIO/wiki/Library-development)
 
