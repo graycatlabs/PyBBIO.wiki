@@ -19,8 +19,9 @@ PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. 
 [MAX31855](https://github.com/alexanderhiam/PyBBIO/wiki/MAX31855)  
 [SafeProcess](https://github.com/alexanderhiam/PyBBIO/wiki/SafeProcess)    
 [Servo](https://github.com/alexanderhiam/PyBBIO/wiki/Servo)    
-[RataryEncoder](https://github.com/alexanderhiam/PyBBIO/wiki/RotaryEncoder)  
-[ADT7310](https://github.com/alexanderhiam/PyBBIO/wiki/ADT7310)  
+[RotaryEncoder](https://github.com/alexanderhiam/PyBBIO/wiki/RotaryEncoder)  
+[ADT7310](https://github.com/alexanderhiam/PyBBIO/wiki/ADT7310)
+[PhantStream](https://github.com/alexanderhiam/PyBBIO/wiki/PhantStream)  
 
 -[Library development](https://github.com/alexanderhiam/PyBBIO/wiki/Library-development)
 
