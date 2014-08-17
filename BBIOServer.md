@@ -35,6 +35,9 @@ Creates a text entry and a submit button with the given label at the current loc
 ####Page.add_monitor(function, label, units='' newline=False)    
 Adds a label to the current position on the page in the form: "**label value units**" where **value** is the return value of the callable object **function** which will be repeatedly called. If **newline** = **True** it will be forced to the next line, otherwise it will stack to the right of the previous object if there is room on the page.
 
+####Page.add_video(ipaddress,port,newline=False)
+Add a video with controls to the current position in the page. It plays the video that is streamed from http://ipaddress:port. If newline=True the text will be put on a new line, otherwise it will be stacked on the current line.
+
 ---
 
 The web server is created using the **BBIOServer** class:    
