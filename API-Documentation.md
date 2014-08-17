@@ -22,6 +22,9 @@ PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. 
 [RotaryEncoder](https://github.com/alexanderhiam/PyBBIO/wiki/RotaryEncoder)  
 [ADT7310](https://github.com/alexanderhiam/PyBBIO/wiki/ADT7310)  
 [PhantStream](https://github.com/alexanderhiam/PyBBIO/wiki/PhantStream)  
+[MMA7660](https://github.com/alexanderhiam/PyBBIO/wiki/MMA7660)  
+[WebCam](https://github.com/alexanderhiam/PyBBIO/wiki/WebCam)
+  
 
 -[Library development](https://github.com/alexanderhiam/PyBBIO/wiki/Library-development)
 
