@@ -27,6 +27,7 @@ Some pins have more than one possible function. These pins can only be in one co
  * Mark Stephens - https://github.com/mrmorphic
  * Matt Ranostay - https://github.com/mranostay
  * Alan Christopher Thomas - https://github.com/alanctkc
+ * Deepak Karki - https://github.com/deepakkarki
 
 ---
 PyBBIO works by reading and writing directly to the `/dev/mem` special file, and therefore it needs root privileges to run.    
