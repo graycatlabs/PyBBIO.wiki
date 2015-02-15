@@ -20,22 +20,3 @@ The **VDD_ADC** pin is connected directly to the AM3359's internal 1.8V ADC supp
 
 Some pins have more than one possible function. These pins can only be in one configuration at a time, so for instance calling **pinMode()** with **GPIO1_18** would disable **PWM1A**, and calling **analogWrite()** with **PWM1A** would disable **GPIO1_18**. 
 <br />
----
-###Contributors  
-(In no particular order)  
- * sbma44 - https://github.com/sbma44
- * Mark Stephens - https://github.com/mrmorphic
- * Matt Ranostay - https://github.com/mranostay
- * Alan Christopher Thomas - https://github.com/alanctkc
- * Deepak Karki - https://github.com/deepakkarki
-
----
-PyBBIO works by reading and writing directly to the `/dev/mem` special file, and therefore it needs root privileges to run.    
-For more info on the mmap technique used by PyBBIO, check out the tutorial [here](http://www.alexanderhiam.com/tutorials/beaglebone-io-using-python-mmap/). 
-<br />
-
----
-
-PyBBIO is part of GSoC 2014 under BeagleBoard.org! Check out Rekha's progress as she adds many cool new features [here](https://github.com/alexanderhiam/PyBBIO/wiki/GSoC-2014). 
-
-And be sure to check out all the other cool BeagleBoard.org GSoC 2014 projects on [elinux.org](http://elinux.org/BeagleBoard/GSoC/2014_Projects).
