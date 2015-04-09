@@ -10,6 +10,16 @@ On Debian or Ubuntu:
 
     # apt-get update && apt-get install python-serial python-setuptools python-dev python-smbus python-pip
 
+
+If you are using a recent Debian image with a 3.14 kernel you will need to downgrade to the 3.8 kernel to use PyBBIO. First check you're kernel version:
+
+    # uname -r
+
+If the printed version starts with '*3.8.*' you can skip this step, otherwise if it starts with '*3.14.*' downgrade to 3.8 with:
+
+    # apt-get update && apt-get install linux-image-3.8.13-bone70
+    # reboot
+
 If you are using a BeagleBone Black you will also need the Device Tree compiler. Try:
 
     # which dtc
