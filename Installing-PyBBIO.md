@@ -33,7 +33,7 @@ If nothing is printed, install dtc. Do not install it from (debain or ubuntu) re
 
 Use pip to install the most recent stable version:
 
-    # pip install PyBBIO
+    # pip install --upgrade PyBBIO
 
 You should be ready to go!
 
