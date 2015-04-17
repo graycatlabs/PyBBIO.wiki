@@ -1,10 +1,10 @@
-##Built-ins  
+##Core
 
 * [The Basics](https://github.com/alexanderhiam/PyBBIO/wiki/The-Basics)
 * [Digital I/O](https://github.com/alexanderhiam/PyBBIO/wiki/Digital-IO)
-* [Analog-to-digital converter](https://github.com/alexanderhiam/PyBBIO/wiki/Analog-to-digital-converter)
-* [Pulse width modulation](https://github.com/alexanderhiam/PyBBIO/wiki/Pulse-width-modulation)
 * [Interrupts](https://github.com/alexanderhiam/PyBBIO/wiki/Interrupts)
+* [Pulse width modulation](https://github.com/alexanderhiam/PyBBIO/wiki/Pulse-width-modulation)
+* [Analog-to-digital converter](https://github.com/alexanderhiam/PyBBIO/wiki/Analog-to-digital-converter)
 * [Serial](https://github.com/alexanderhiam/PyBBIO/wiki/serial)
 * [SPI](https://github.com/alexanderhiam/PyBBIO/wiki/SPI)
 * [Software SPI](https://github.com/alexanderhiam/PyBBIO/wiki/Software-SPI)
