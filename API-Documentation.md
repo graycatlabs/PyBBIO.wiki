@@ -16,6 +16,7 @@ PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. 
 * [ADS786x](https://github.com/alexanderhiam/PyBBIO/wiki/ADS786x)
 * [ADT7310](https://github.com/alexanderhiam/PyBBIO/wiki/ADT7310)
 * [BBIOServer](https://github.com/alexanderhiam/PyBBIO/wiki/BBIOServer)
+* [BMP183](https://github.com/alexanderhiam/PyBBIO/wiki/BMP183)
 * [DACx311](https://github.com/alexanderhiam/PyBBIO/wiki/DACx311)
 * [EventIO](https://github.com/alexanderhiam/PyBBIO/wiki/EventIO)
 * [LiquidCrystal](https://github.com/alexanderhiam/PyBBIO/wiki/LiquidCrystal)
