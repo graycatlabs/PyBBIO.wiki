@@ -11,9 +11,7 @@ The BeagleBone Black (BBB) has two exposed I2C buses.
  
 The 2 I2C buses are accessed through the pre-initialized objects **I2C1** and **I2C2**.
 
-***
-
-##Methods
+##API
 
 ####I2Cn.open(use_10bit_address=False):
 Initialize the I2C bus interface.
