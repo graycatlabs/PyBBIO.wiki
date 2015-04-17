@@ -8,7 +8,7 @@
 * [Serial](https://github.com/alexanderhiam/PyBBIO/wiki/serial)
 * [SPI](https://github.com/alexanderhiam/PyBBIO/wiki/SPI)
 * [Software SPI](https://github.com/alexanderhiam/PyBBIO/wiki/Software-SPI)
-* [I2C](https://github.com/alexanderhiam/PyBBIO/wiki/i2C)
+* [I2C](https://github.com/alexanderhiam/PyBBIO/wiki/I2C)
 
 ##Libraries
 PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. They may be imported and used after importing PyBBIO.  
