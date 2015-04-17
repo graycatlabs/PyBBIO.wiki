@@ -1,65 +1,33 @@
 This library allows you to communicate with I2C devices.
-The BeagleBone Black (BBB) has three I2C buses.
+The BeagleBone Black (BBB) has two exposed I2C buses.
  
- * i2c0: Not exposed in the expansion headers
- * i2c1: pins P9 17--clock, 18--data (and 24,26)
- * i2c2: pins P9 19--clock, 20--data (and 21,22)
+####I2C1 :
+ * **SCL** : P9_17
+ * **SDA** : P9_18
 
-i2c-0 is used for eeprom access so its not useable
+####I2C2 :
+ * **SCL** : P9_19
+ * **SDA** : P9_20
  
-The 2 I2C buses are accessed through pre-initialized objects named Wire1 and Wire2
-Each is used with the following methods by calling `Wire1.method-name()` or `Wire2.method-name()`
-
+The 2 I2C buses are accessed through the pre-initialized objects **I2C1** and **I2C2**.
 
 ***
 
+##Methods
 
-#Functions
+####I2Cn.open(use_10bit_address=False):
+Initialize the I2C bus interface.
+If the optional argument use_10bit_address=True the bus will use 10-bit slave addresses instead of 7-bit addresses.
 
-## begin():
-   
-Initializes the I2C bus with BBB as master.
-	
-## write(addr, reg, val):
- 
-Writes value 'val' to address 'addr'
-addr : integer between (0-127) - Address of slave device
-reg : register of the slave device you want to write to
-val : string, integer or list - if list, writes each value in the list
-returns number of bytes written
-	
-## _format(val):
+####I2Cn.close(use_10bit_address=False):
+Closes the I2C bus interface.
 
-Used to format values given to write into reqd format 
-val : string or list (of integers or strings)
-returns : list of integers, if bad paramater - returns None
-        
-## read(addr, reg, size=1):
-        
-Reads 'size' number of bytes from slave device 'addr'
-addr : integer between (0-127) - Address of slave device
-reg : register of the slave device you want to read from
-size : integer - number of bytes to be read
-returns an int if size is 1; else list of integers
-        
-	
-## end(self):
-        
-BBB exits the bus
-	
-## _process(val):
-        
-Internal function to handle datatype conversions while writing to the devices
-val - some object
-returns a processed val that can be written to the I2C device
- 
-## prints(addr, string):
-         
-prints a string to the device with address 'addr' 
-addr : integer(0-127) - address of slave device
-string : string - to be written to slave device
+####I2Cn.read(slave_addr, n_bytes):
+Reads n_bytes words from the I2C slave device with the given address and returns them as a list.
 
-## i2c_cleanup():
-    
-Ensures that all i2c buses opened by current process are freed. 
- 
+####I2Cn.readTransaction(slave_addr, tx_byte, n_bytes)
+Writes tx_byte then immediately reads n_bytes words from the I2C slave device with the given address and returns them as a list.
+
+####I2Cn.write(slave_addr, [bytes])
+Writes the given list of bytes to the I2C slave device with the given address. Only integers in the range [0,255] are valid.
+
