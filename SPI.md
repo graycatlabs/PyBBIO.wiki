@@ -15,7 +15,7 @@ The SPI objects allow you to interface with SPI devices. The beagleBone Black ha
 
 The 2 SPI interfaces are controlled using the two pre-initialized objects **SPI0** and **SPI1**. They are activated by calling `SPI0.begin()` and `SPI1.begin()` respectively, and are controlled using the methods described below.
 
-**SPI0** has one chip select (**CS0**), and **SPI1** has two (**CS0** and **CS1**). The chip select is passed to each of the methods as an integer (e.g. `SPI0.read(0, 5)` to read 5 words from **SPI0** using its **CS0**, or `SPI0.read(1, 5)` to read 5 words from **SPI1** using **CS1**). 
+**SPI0** has one chip select (**CS0**), and **SPI1** has two (**CS0** and **CS1**). The chip select is passed to each of the methods as an integer (e.g. `SPI0.read(0, 5)` to read 5 words from **SPI0** using its **CS0**, or `SPI1.read(1, 5)` to read 5 words from **SPI1** using **CS1**). 
 
 **Note:** The BeagleBone's SPI kernel driver doesn't currently support disabling the SPI module's chip selects, so if you're using GPIO pins for chip select signals, the SPI module will still be toggling the specified chip select. **To avoid activating two SPI devices at the same time you should not combine GPIO chip selects and the built-in chip selects on the same bus**.
 
