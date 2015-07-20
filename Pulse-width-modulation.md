@@ -11,10 +11,11 @@ The BeagleBone's AM3359 processor offers a few ways of generating PWM signals. F
 Sets the duty cycle of the given PWM output using the given resolution. The resolution defaults to 8 bits, so if no resolution is given it acts like Arduino's analogWrite(), taking values in the range 0-255. Resolution may be one of the defined **RES_8BIT**, **RES_16BIT** to take advantage of the 16-bit timer (values of 0-65536), **PERCENT** to set the duty cycle in percent, or any integer greater than 0. 'value' should be an integer.
 
 #####pwmWrite(pwm_pin, value, resolution=RES_8BIT)    
-Exactly the same as analogWrite(); for those who don't like 'analog' in the name.
+Exactly the same as `analogWrite()`; for those who don't like 'analog' in the name.
 
 #####pwmFrequency(pwm_pin, freq_hz)    
-Sets the frequency in Hertz of the given PWM pin's module. Each module can only run at a single frequency, so PWM1A and PWM1B will always be running at the same frequency, and likewise for PWM2A and PWM2B. If not called, the frequency of each module will default to 10kHz.
+Sets the frequency in Hertz of the given PWM pin's module. Each module can only run at a single frequency, so PWM1A and PWM1B will always be running at the same frequency, and likewise for PWM2A and PWM2B. If not called, the frequency of each module will default to 10kHz.  
+*Note: the output signal won't be enabled until `analogWrite()` or `pwmWrite()` is called.*
 
 #####pwmEnable(pwm_pin)    
 Enables the given pin for output. Called automatically by analogWrite(), so shouldn't generally need to be called.
