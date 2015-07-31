@@ -5,7 +5,6 @@ It is modeled after the [Arduino](http://arduino.cc) API so as to create a frien
 ###- [Installing, updating and uninstalling](https://github.com/alexanderhiam/PyBBIO/wiki/Installing-PyBBIO)
 ###- [Using PyBBIO](https://github.com/alexanderhiam/PyBBIO/wiki/Using-PyBBIO)
 ###- [API Documentation](https://github.com/alexanderhiam/PyBBIO/wiki/API-Documentation)
-###- [Similar projects](https://github.com/alexanderhiam/PyBBIO/wiki/Similar-projects)
 
 ## BeagleBone Pinout  
 
