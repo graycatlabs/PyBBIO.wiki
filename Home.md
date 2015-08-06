@@ -6,6 +6,8 @@ It is modeled after the [Arduino](http://arduino.cc) API so as to create a frien
 ###- [Using PyBBIO](https://github.com/alexanderhiam/PyBBIO/wiki/Using-PyBBIO)
 ###- [API Documentation](https://github.com/alexanderhiam/PyBBIO/wiki/API-Documentation)
 
+[![Join the chat at https://gitter.im/graycatlabs/PyBBIO](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/graycatlabs/PyBBIO?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 ## BeagleBone Pinout  
 
 <a href="http://graycat.io/wp-content/uploads/2015/04/beaglebone_pinout1.png">
