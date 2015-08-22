@@ -11,7 +11,7 @@
 * [I2C](https://github.com/alexanderhiam/PyBBIO/wiki/I2C)
 
 ##Libraries
-PyBBIO includes its own libraries, which are stored in **`PyBBIO/libraries/`**. They may be imported and used after importing PyBBIO.  
+PyBBIO includes a bunch of modules for things like external sensors, etc., which can be imported from **`bbio.libraries`**.  
 
 * [ADS786x](https://github.com/alexanderhiam/PyBBIO/wiki/ADS786x)
 * [ADT7310](https://github.com/alexanderhiam/PyBBIO/wiki/ADT7310)
