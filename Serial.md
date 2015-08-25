@@ -13,7 +13,7 @@ The BeagleBone's processor includes six UART, or Universal Asynchronous Receiver
 Each of the four serial modules are accessed through pre-initialized objects named **Serial1**, **Serial2**, **Serial4** and **Serial5** (the UART3 RX and TX lines are not available). Each is used with the following methods by calling **`Serialx.method_name()`**.
 
 #####begin(baud, timeout=1)    
-Initializes the serial port at the given baud rate. The optional **timeout** argument is the number of seconds to wait when reading from the RX line before giving up if no data is present. If **timeout** = 0 then **read()** will block until data is received. This method must be called before any of the below methods will work.
+Initializes the serial port at the given baud rate. The optional **timeout** argument is the number of seconds to wait when reading from the RX line before giving up if no data is present. If **timeout** = None then **read()** will block until data is received. This method must be called before any of the below methods will work.
 
 #####end()    
 Closes the serial port. This should be called prior to reinitializing at a new baud rate.
