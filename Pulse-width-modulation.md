@@ -14,7 +14,7 @@ Sets the duty cycle of the given PWM output using the given resolution. The reso
 Exactly the same as `analogWrite()`; for those who don't like 'analog' in the name.
 
 #####pwmFrequency(pwm_pin, freq_hz)    
-Sets the frequency in Hertz of the given PWM pin's module. Each module can only run at a single frequency, so PWM1A and PWM1B will always be running at the same frequency, and likewise for PWM2A and PWM2B. If not called, the frequency of each module will default to 10kHz.  
+Sets the frequency in Hertz of the given PWM pin's module. Each module can only run at a single frequency, so PWM1A and PWM1B will always be running at the same frequency, and likewise for PWM2A and PWM2B. If not called, the frequency of each module will default to 100kHz.  
 *Note: the output signal won't be enabled until `analogWrite()` or `pwmWrite()` is called.*
 
 #####pwmEnable(pwm_pin)    
