@@ -2,7 +2,7 @@ PyBBIO is a Python library for hardware IO support on the TI Beaglebone.
 
 It is modeled after the [Arduino](http://arduino.cc) API so as to create a friendly and familiar development environment.
 
-[![Join the chat at https://gitter.im/graycatlabs/PyBBIO](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/graycatlabs/PyBBIO?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+**Need some help?** Try asking in the new PyBBIO chat room - [![Join the chat at https://gitter.im/graycatlabs/PyBBIO](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/graycatlabs/PyBBIO?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ### Documentation
 
