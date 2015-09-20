@@ -62,6 +62,14 @@ Sets the maximum SPI clock frequency (in Hz) to use for the given chip select.
 ####SPIx.setBitsPerWord(cs, bits_per_word)
 Sets the SPI bits per word for the given chip select to the given value. 
 
+####SPIx.setMSBFirst(cs)
+Sets the SPI bit order for the given chip select to be most significant bit first.  
+Raises an exception if unable to set the bit order.
+
+####SPIx.setLSBFirst(cs)
+Sets the SPI bit order for the given chip select to be least significant bit first.  
+Raises an exception if unable to set the bit order.
+
 ####SPIx.setCSActiveLow(cs)
 Sets the SPI interface to use a low level when activating the given chip select. (default)
 
