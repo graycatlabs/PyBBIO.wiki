@@ -1,4 +1,4 @@
-Included in PyBBIO is about the simplest possible example library, found at <b>`PyBBIO/libraries/example.py`</b>, and there's a test program that demonstrates using it found at **`PyBBIO/tests/library_test.py`**. That's not very exciting though, so let's walk through a slightly more useful library.
+Included in PyBBIO is about the simplest possible example library, found at <b>`PyBBIO/bbio/libraries/example.py`</b>, and there's a test program that demonstrates using it found at **`PyBBIO/tests/library_test.py`**. That's not very exciting though, so let's walk through a slightly more useful library.
 
 In the spirit of Arduino, we'll use the [same example they use](http://arduino.cc/en/Hacking/LibraryTutorial) to write our first library: Morse code. 
 
