@@ -35,7 +35,7 @@ When run, this program will blink SOS in Morse code on the USR3 LED (next to the
 
 At this point we have two options; we can either stick the **dot()** and **dash()** functions into a file and call it a library, or we can take the more complete and self-contained object-oriented approach. We'll start with the first:
 
-To turn this into a library, all that is needed is to create a file in the **libraries/** directory, we'll use **libraries/morse_simple.py** for this. It should look something like this:
+To turn this into a library, all that is needed is to create a file in the **bbio/libraries/** directory, we'll use **bbio/libraries/morse_simple.py** for this. It should look something like this:
 ```python
 from bbio import *
 
@@ -56,7 +56,7 @@ The first thing to do in any library that uses any of PyBBIO's functions or cons
 If we wanted to use this library to blink SOS on the USR3 LED again, we would write something like this:
 ```python
 from bbio import *
-from morse_simple import *
+from bbio.libraries.morse_simple import dot, dash
 
 pin = USR3
 
@@ -75,9 +75,9 @@ Note that we import **bbio** before **morse_simple**.
 
 Well, that gets the job done, but what if we wanted to transmit a few different messages all on different pins? We might end up with a global variable for each pin, as well as a **pinMode()** for each in the **setup()** routine. This seems a bit redundant, so it would be nice to have a "Morse code transmitter" object for each, which would set the pin direction for us. This is easily achieved with a [Python class](http://docs.python.org/tutorial/classes.html).
 
-Before we go any further, while this library works just fine in a single file, or module, it tends to be a bit neater if **libraries/** contains only directories. To do this we use what Python calls a Package. In its simplest form, a Package is just a directory containing a file called **\_\_init\_\_.py**. With this file, the directory, or Package, can be imported just as if it were a .py file, and **\_\_init\_\_.py** will be evaluated automatically. This also provides a place to put any sort of documentation or license files.
+Before we go any further, while this library works just fine in a single file, or module, it tends to be a bit neater if **bbio/libraries/** contains only directories. To do this we use what Python calls a Package. In its simplest form, a Package is just a directory containing a file called **\_\_init\_\_.py**. With this file, the directory, or Package, can be imported just as if it were a .py file, and **\_\_init\_\_.py** will be evaluated automatically. This also provides a place to put any sort of documentation or license files.
 
-So we'll create the directory **libraries/morse/**, and a file in it called **\_\_init\_\_.py**. We could simply put all our code into this file, but I always like to create at least one additional file with a more descriptive name, so we'll also create the file **libraries/morse/morse.py**. To have this file imported with the package, we need only put a single line into **\_\_init\_\_.py**:
+So we'll create the directory **bbio/libraries/morse/**, and a file in it called **\_\_init\_\_.py**. We could simply put all our code into this file, but I always like to create at least one additional file with a more descriptive name, so we'll also create the file **bbio/libraries/morse/morse.py**. To have this file imported with the package, we need only put a single line into **\_\_init\_\_.py**:
 ```python
 from morse import *
 ```
@@ -112,7 +112,7 @@ class Morse:
 So once we have that all saved, let's use it to first blink SOS on the USR2 LED, then on the USR3 LED:
 ```python
 from bbio import *
-from morse import *
+from bbio.libraries.morse import Morse
 
 morse1 = Morse(USR2)
 morse2 = Morse(USR3)
