@@ -23,3 +23,14 @@ The **VDD_ADC** pin is connected directly to the AM3359's internal 1.8V ADC supp
 
 Some pins have more than one possible function. These pins can only be in one configuration at a time, so for instance calling **pinMode()** with **GPIO1_18** would disable **PWM1A**, and calling **analogWrite()** with **PWM1A** would disable **GPIO1_18**. 
 <br />
+
+--- 
+
+**Version numbers**
+
+PyBBIO version numbers are in the format ***x.y.z*** where:
+
+ * ***x*** is the major release number - may include non-back-compatible API changes
+ * ***y*** is the minor release number - new features with full back-compatibility
+ * ***z*** is the patch number - bug fixes and other minor tweaks
+
