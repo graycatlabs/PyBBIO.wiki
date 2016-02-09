@@ -5,7 +5,11 @@ Logitech C270
 Logitech C920  
 Logitech C930  
 Example for using this library can be found [here](https://github.com/rseetham/PyBBIO/blob/cam/examples/webcam_test.py)  
-Example for using this library to embed the video in BBIOServer can be found [here](https://github.com/rseetham/PyBBIO/blob/cam/examples/webcam_bbioserver_test.py) 
+Example for using this library to embed the video in BBIOServer can be found [here](https://github.com/rseetham/PyBBIO/blob/cam/examples/webcam_bbioserver_test.py)
+
+EDIT : GSreamer has to be downloaded for this to work 
+apt-get install python-gst0.10
+apt-get install gstreamer0.10-plugins 
 
 ***
 
