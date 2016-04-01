@@ -1,12 +1,6 @@
-It is assumed that your Beaglebone is already set up and configured on your network, and that you have already SSHed onto it. These steps must all be run with root privileges. 
+It is assumed that your Beaglebone is already set up and configured on your network, and that you have already SSHed onto it. It is also assumed that you are running a Debian or Ubuntu image, as Angstrom support is no longer guaranteed. Currently, only the 3.8 kernel is supported - it is recommended to use the official Debian 7.9 image from [beagleboard.org/latest-images](http://beagleboard.org/latest-images). The following steps must be run with root privileges. 
 
 The first step is to install the dependencies: 
-
-On Angstrom:
-
-    # opkg update && opkg install python-distutils python-setuptools python-mmap python-pyserial python-smbus python-pip
-
-On Debian or Ubuntu:
 
     # apt-get update && apt-get install python-serial python-setuptools python-dev python-smbus python-pip
 
@@ -17,14 +11,20 @@ If you are using a recent Debian image with a 3.14 kernel you will need to downg
 
 If the printed version starts with '*3.8.*' you can skip this step, otherwise if it starts with '*3.14.*' downgrade to 3.8 with:
 
-    # apt-get update && apt-get install linux-image-3.8.13-bone70
+    # apt-get update && apt-get install linux-image-3.8.13-bone79
     # reboot
 
-If you are using a BeagleBone Black you will also need the Device Tree compiler. Try:
+If you didn't have to downgrade from 3.14, make sure you have the latest 3.8 build:
+
+    # cd /opt/scripts/tools/ 
+    # git pull 
+    # ./update_kernel.sh
+
+You should also make sure you have the Device Tree compiler. Try:
 
     # which dtc
 
-If nothing is printed, install dtc. Do not install it from (debain or ubuntu) repository or you get `dtc: invalid option — ‘@’` install instead the github version: 
+If nothing is printed, install dtc: 
 
     # cd /tmp/
     # wget -c https://raw.github.com/RobertCNelson/tools/master/pkgs/dtc.sh 
