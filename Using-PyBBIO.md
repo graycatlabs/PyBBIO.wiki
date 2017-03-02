@@ -12,7 +12,7 @@ def loop():
       until ctrl-c is pressed, or stop() is called from within. """
 
 # We then pass the two functions to run() to start the program:
-run(setup, main) 
+run(setup, loop) 
 ```
 Unlike the Arduino environment it is not required that there be functions explicitly named **setup()** and **loop()**, however it is required that **run()** be passed one callable object to be called once, followed by a second callable object to be called repeatedly.
 
