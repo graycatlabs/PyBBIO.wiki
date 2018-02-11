@@ -4,13 +4,13 @@ It is modeled after the [Arduino](http://arduino.cc) API so as to create a frien
 
 **Need some help?** Try asking in the new PyBBIO chat room - [![Join the chat at https://gitter.im/graycatlabs/PyBBIO](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/graycatlabs/PyBBIO?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-###Documentation
+### Documentation
 
 * **[Installing, updating and uninstalling](https://github.com/alexanderhiam/PyBBIO/wiki/Installing-PyBBIO)**
 * **[Using PyBBIO](https://github.com/alexanderhiam/PyBBIO/wiki/Using-PyBBIO)**
 * **[API Documentation](https://github.com/alexanderhiam/PyBBIO/wiki/API-Documentation)**
 
-###BeagleBone Pinout
+### BeagleBone Pinout
 
 <a href="http://graycat.io/wp-content/uploads/2015/04/beaglebone_pinout1.png">
 <img src="http://graycat.io/wp-content/uploads/2015/04/beaglebone_pinout1-750x302.png" alt="BeagleBone pinout" width="650px" />
@@ -24,7 +24,7 @@ The **VDD_ADC** pin is connected directly to the AM3359's internal 1.8V ADC supp
 Some pins have more than one possible function. These pins can only be in one configuration at a time, so for instance calling **pinMode()** with **GPIO1_18** would disable **PWM1A**, and calling **analogWrite()** with **PWM1A** would disable **GPIO1_18**. 
 <br />
 
-###Version numbering
+### Version numbering
 
 PyBBIO version numbers are in the format ***x.y.z*** where:
 
